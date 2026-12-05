@@ -1,2395 +1,2169 @@
 {
-  "label": "Actualité américaine et parisienne • 4 décembre 2026 • Niveau A1",
-  "date": "2026-12-04",
-  "level": "A1",
-  "generated_at": "2026-12-04T05:55:00-05:00",
-  "vocabularyWords": [
-    "panne",
-    "avions",
-    "annulés",
-    "réseau",
-    "monnaie",
-    "baisse",
-    "protège",
-    "budget",
-    "fermeture",
-    "tableau",
-    "peintre",
-    "gratuite"
-  ],
-  "phrases": [
-    "Bonjour, et bienvenue.",
-    "Voici les nouvelles du jour, en français très simple.",
-    "Aujourd'hui, nous sommes le vendredi quatre décembre.",
-    "Nous avons cinq nouvelles.",
-    "Trois nouvelles sont des États-Unis.",
-    "Deux nouvelles sont de Paris.",
-    "Écoutez bien.",
-    "On commence.",
-    "Première nouvelle : les avions et la panne de la FAA.",
-    "La FAA est une agence américaine.",
-    "Elle contrôle les avions dans le ciel des États-Unis.",
-    "Le treize novembre, il y a une grande panne.",
-    "C'est un vendredi après-midi.",
-    "Le réseau des contrôleurs aériens ne marche pas.",
-    "Les contrôleurs ne parlent pas bien avec les pilotes.",
-    "Alors, la FAA arrête tous les avions.",
-    "Les avions restent au sol pendant environ quatre heures.",
-    "Ensuite, il y a beaucoup de vols annulés.",
-    "Selon une étude, il y a environ vingt mille vols annulés en quatre jours.",
-    "Des milliers de voyageurs restent à l'aéroport.",
-    "Pourquoi cette panne ?",
-    "Le problème vient d'un routeur.",
-    "Un routeur est une petite machine pour internet.",
-    "Ce routeur est dans l'Arkansas.",
-    "L'installation du routeur est mauvaise.",
-    "Le routeur envoie trop de données.",
-    "Le réseau est trop plein, et il s'arrête.",
-    "Mercredi, le ministre des Transports parle devant des sénateurs.",
-    "Il s'appelle Sean Duffy.",
-    "Il dit : la faute est à une entreprise privée.",
-    "Cette entreprise s'appelle L3Harris.",
-    "Elle s'occupe du réseau pour la FAA.",
-    "Mais Sean Duffy dit aussi : la FAA doit mieux surveiller.",
-    "Il dit : « Cet incident ne va pas recommencer. »",
-    "Des sénateurs posent des questions.",
-    "Pourquoi faire ce travail un vendredi après-midi ?",
-    "Le vendredi, il y a beaucoup de vols.",
-    "Une sénatrice dit : on ne peut pas accuser seulement l'entreprise.",
-    "Deuxième nouvelle : le bitcoin tombe.",
-    "Le bitcoin est une monnaie numérique.",
-    "On ne peut pas toucher un bitcoin.",
-    "Il existe seulement sur les ordinateurs.",
-    "Mercredi, un bitcoin vaut plus de cinquante-neuf mille dollars.",
-    "Jeudi matin, il vaut environ cinquante et un mille dollars.",
-    "C'est une baisse de presque quinze pour cent.",
-    "C'est le prix le plus bas depuis deux ans.",
-    "Plus tard jeudi, le prix remonte un peu.",
-    "Pourquoi cette baisse ?",
-    "À cause d'un message du gouvernement américain.",
-    "Le message parle du chiffrement.",
-    "Le chiffrement protège les secrets sur internet.",
-    "Par exemple, il protège les mots de passe et l'argent.",
-    "Il protège aussi les bitcoins.",
-    "Selon le gouvernement, l'intelligence artificielle trouve de nouvelles idées.",
-    "Ces idées peuvent être un danger pour le chiffrement.",
-    "Le gouvernement demande de changer vite le chiffrement.",
-    "Il faut un nouveau chiffrement, plus fort.",
-    "De grandes entreprises sont d'accord, par exemple Google, Apple et Microsoft.",
-    "Mais une autre agence dit : il n'y a pas de danger immédiat.",
-    "Les experts disent aussi : aujourd'hui, le bitcoin n'est pas en danger.",
-    "Mais les gens ont peur.",
-    "Alors, beaucoup de gens vendent leurs bitcoins.",
-    "Troisième nouvelle : le budget et le Congrès.",
-    "Le Congrès, c'est le Sénat et la Chambre des représentants.",
-    "Le Congrès vote le budget du gouvernement.",
-    "Le budget, c'est l'argent pour l'État.",
-    "Il y a une date limite : le jeudi onze décembre.",
-    "Avant cette date, le Congrès doit voter.",
-    "Sinon, il y a une fermeture du gouvernement.",
-    "Pendant une fermeture, beaucoup de bureaux ferment.",
-    "Beaucoup d'employés de l'État ne reçoivent pas leur salaire.",
-    "Le Congrès a une semaine.",
-    "Le problème, c'est l'Iran.",
-    "Les États-Unis sont en guerre contre l'Iran.",
-    "Les démocrates veulent une règle dans le budget.",
-    "Ils veulent limiter l'argent pour les attaques contre l'Iran.",
-    "Pour eux, le Congrès doit d'abord dire oui.",
-    "L'argent pour défendre les soldats reste.",
-    "Beaucoup de républicains ne veulent pas cette règle.",
-    "Le chef des républicains au Sénat s'appelle John Thune.",
-    "Il dit : la priorité, c'est garder le gouvernement ouvert.",
-    "Il dit aussi : je veux parler avec les démocrates.",
-    "Pour le moment, il n'y a pas d'accord.",
-    "Beaucoup d'experts pensent à une solution courte.",
-    "C'est-à-dire un petit budget, pour quelques semaines.",
-    "Quatrième nouvelle : maintenant, une nouvelle de Paris.",
-    "Le musée d'Orsay a un nouveau tableau.",
-    "Le musée d'Orsay est un grand musée de Paris.",
-    "Il est au bord de la Seine.",
-    "Le tableau s'appelle « Boulevard vu d'en haut ».",
-    "Le peintre s'appelle Gustave Caillebotte.",
-    "C'est un peintre français.",
-    "Il peint ce tableau en mille huit cent quatre-vingts.",
-    "Le tableau montre le boulevard Haussmann, à Paris.",
-    "Le peintre regarde la rue depuis son balcon.",
-    "On voit la rue d'en haut, avec des arbres et des gens.",
-    "Le tableau coûte sept millions deux cent mille euros.",
-    "Le musée ne paie pas.",
-    "Une grande banque française paie le tableau.",
-    "La banque s'appelle la Société Générale.",
-    "Elle donne le tableau au musée.",
-    "Pourquoi cette banque ?",
-    "Aujourd'hui, la Société Générale a un bureau sur le boulevard Haussmann.",
-    "C'est le même boulevard que sur le tableau !",
-    "Pour la France, ce tableau est un « trésor national ».",
-    "Un trésor national ne peut pas quitter la France.",
-    "Jeudi, le musée montre le tableau au public.",
-    "Maintenant, le musée d'Orsay a dix-neuf tableaux de Caillebotte.",
-    "Et cette année, le musée a quarante ans.",
-    "Ce week-end, pour son anniversaire, il y a des concerts et des ateliers.",
-    "Beaucoup d'activités sont gratuites.",
-    "Cinquième nouvelle : encore une nouvelle de Paris.",
-    "Aujourd'hui, le marché de Noël de l'Hôtel de Ville ouvre.",
-    "Il est devant la mairie de Paris.",
-    "Le marché est ouvert jusqu'au trois janvier.",
-    "Il y a des chalets en bois.",
-    "Dans les chalets, on vend des cadeaux et des choses à manger.",
-    "L'entrée est gratuite.",
-    "À Paris, il y a beaucoup de marchés de Noël.",
-    "Par exemple, il y a un grand marché sur les Champs-Élysées.",
-    "Là-bas, il y a presque deux cents chalets.",
-    "Il y a aussi une patinoire.",
-    "Une patinoire, c'est une piste de glace pour patiner.",
-    "Et ce soir, le musée du Louvre est gratuit après dix-huit heures.",
-    "C'est gratuit le premier vendredi de chaque mois.",
-    "Mais il faut réserver.",
-    "Attention, ce week-end, il fait froid et gris.",
-    "Dimanche matin, il y a peut-être du gel autour de Paris.",
-    "Mettez un manteau chaud !",
-    "Voilà, c'est tout pour aujourd'hui.",
-    "Petit résumé.",
-    "Aux États-Unis, une panne de la FAA arrête les avions en novembre, et le ministre parle devant le Sénat.",
-    "Le bitcoin tombe à son prix le plus bas depuis deux ans.",
-    "Le Congrès a une semaine pour voter le budget.",
-    "À Paris, le musée d'Orsay a un nouveau tableau de Caillebotte.",
-    "Et le marché de Noël de l'Hôtel de Ville ouvre aujourd'hui.",
-    "C'est la fin de ce résumé.",
-    "Merci d'écouter.",
-    "À demain !"
-  ],
-  "glossary": {
-    "bonjour": {
-      "french": "bonjour",
-      "english": "hello; good morning",
-      "level": "A1",
-      "tag": "greetings"
-    },
-    "et": {
-      "french": "et",
-      "english": "and",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "bienvenue": {
-      "french": "la bienvenue",
-      "english": "welcome",
-      "level": "A1",
-      "tag": "greetings"
-    },
-    "voici": {
-      "french": "voici",
-      "english": "here is; here are",
-      "level": "A1",
-      "tag": "general"
-    },
-    "les": {
-      "french": "les",
-      "english": "the",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "nouvelles": {
-      "french": "la nouvelle",
-      "english": "news stories",
-      "level": "A1",
-      "tag": "news"
-    },
-    "du": {
-      "french": "du (de + le)",
-      "english": "of the",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "jour": {
-      "french": "un jour",
-      "english": "day",
-      "level": "A1",
-      "tag": "time"
-    },
-    "en": {
-      "french": "en",
-      "english": "in",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "français": {
-      "french": "français",
-      "english": "French; French people; in French",
-      "level": "A1",
-      "tag": "places"
-    },
-    "très": {
-      "french": "très",
-      "english": "very",
-      "level": "A1",
-      "tag": "general"
-    },
-    "simple": {
-      "french": "simple",
-      "english": "simple; easy",
-      "level": "A1",
-      "tag": "general"
-    },
-    "aujourd'hui": {
-      "french": "aujourd'hui",
-      "english": "today",
-      "level": "A1",
-      "tag": "time"
-    },
-    "nous": {
-      "french": "nous",
-      "english": "we",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "sommes": {
-      "french": "être",
-      "english": "(we) are",
-      "level": "A1",
-      "tag": "general"
-    },
-    "le": {
-      "french": "le",
-      "english": "the",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "vendredi": {
-      "french": "vendredi",
-      "english": "Friday",
-      "level": "A1",
-      "tag": "general"
-    },
-    "quatre": {
-      "french": "quatre",
-      "english": "four",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "décembre": {
-      "french": "décembre",
-      "english": "December",
-      "level": "A1",
-      "tag": "time"
-    },
-    "avons": {
-      "french": "avoir",
-      "english": "(we) have",
-      "level": "A1",
-      "tag": "general"
-    },
-    "cinq": {
-      "french": "cinq",
-      "english": "five",
-      "level": "A1",
-      "tag": "general"
-    },
-    "trois": {
-      "french": "trois",
-      "english": "three",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "sont": {
-      "french": "être",
-      "english": "are",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "des": {
-      "french": "des / de",
-      "english": "some; of the; from the (des États-Unis)",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "états-unis": {
-      "french": "les États-Unis",
-      "english": "the United States",
-      "level": "A1",
-      "tag": "places"
-    },
-    "deux": {
-      "french": "deux",
-      "english": "two",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "de": {
-      "french": "de",
-      "english": "of; from",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "paris": {
-      "french": "Paris",
-      "english": "(name) Paris",
-      "level": "A1",
-      "tag": "places"
-    },
-    "écoutez": {
-      "french": "écouter",
-      "english": "listen",
-      "level": "A1",
-      "tag": "learning"
-    },
-    "bien": {
-      "french": "bien",
-      "english": "well; carefully",
-      "level": "A1",
-      "tag": "general"
-    },
-    "on": {
-      "french": "on",
-      "english": "we",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "commence": {
-      "french": "commencer",
-      "english": "begins; starts (on commence = let's begin)",
-      "level": "A1",
-      "tag": "general"
-    },
-    "première": {
-      "french": "premier",
-      "english": "first",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "nouvelle": {
-      "french": "la nouvelle",
-      "english": "news story",
-      "level": "A1",
-      "tag": "news"
-    },
-    "avions": {
-      "french": "l'avion",
-      "english": "planes",
-      "level": "A1",
-      "tag": "travel"
-    },
-    "la": {
-      "french": "la / là",
-      "english": "the; (là) there",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "panne": {
-      "french": "la panne",
-      "english": "breakdown; outage",
-      "level": "A2",
-      "tag": "transport"
-    },
-    "faa": {
-      "french": "FAA",
-      "english": "(name) FAA, US aviation agency",
-      "level": "A1",
-      "tag": "names"
-    },
-    "est": {
-      "french": "être",
-      "english": "is",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "une": {
-      "french": "une",
-      "english": "a; an; one",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "agence": {
-      "french": "l'agence",
-      "english": "agency",
-      "level": "A2",
-      "tag": "government"
-    },
-    "américaine": {
-      "french": "américain",
-      "english": "American",
-      "level": "A1",
-      "tag": "countries"
-    },
-    "elle": {
-      "french": "elle",
-      "english": "she; it",
-      "level": "A1",
-      "tag": "general"
-    },
-    "contrôle": {
-      "french": "contrôler",
-      "english": "controls; manages",
-      "level": "A1",
-      "tag": "transport"
-    },
-    "dans": {
-      "french": "dans",
-      "english": "in",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "ciel": {
-      "french": "le ciel",
-      "english": "sky",
-      "level": "A1",
-      "tag": "weather"
-    },
-    "treize": {
-      "french": "treize",
-      "english": "thirteen",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "novembre": {
-      "french": "novembre",
-      "english": "November",
-      "level": "A1",
-      "tag": "time"
-    },
-    "il": {
-      "french": "il",
-      "english": "he; it; (il y a) there is",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "y": {
-      "french": "y",
-      "english": "(il y a) there is; there are",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "a": {
-      "french": "avoir / à",
-      "english": "has; (à) to, at, in",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "grande": {
-      "french": "grand",
-      "english": "big; great",
-      "level": "A1",
-      "tag": "description"
-    },
-    "c'est": {
-      "french": "c'est",
-      "english": "it is; this is",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "un": {
-      "french": "un",
-      "english": "a; an; one",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "après-midi": {
-      "french": "l'après-midi",
-      "english": "afternoon",
-      "level": "A1",
-      "tag": "time"
-    },
-    "réseau": {
-      "french": "le réseau",
-      "english": "network",
-      "level": "A2",
-      "tag": "technology"
-    },
-    "contrôleurs": {
-      "french": "le contrôleur",
-      "english": "controllers",
-      "level": "A2",
-      "tag": "travel"
-    },
-    "aériens": {
-      "french": "aérien",
-      "english": "air (traffic) — adjective",
-      "level": "A2",
-      "tag": "travel"
-    },
-    "ne": {
-      "french": "ne",
-      "english": "not (ne ... pas)",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "marche": {
-      "french": "marcher / le marché",
-      "english": "works (ne marche pas = does not work); (marché) market",
-      "level": "A1",
-      "tag": "general"
-    },
-    "pas": {
-      "french": "pas",
-      "english": "not (ne... pas)",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "parlent": {
-      "french": "parler",
-      "english": "speak; talk",
-      "level": "A1",
-      "tag": "general"
-    },
-    "avec": {
-      "french": "avec",
-      "english": "with",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "pilotes": {
-      "french": "le pilote",
-      "english": "pilots",
-      "level": "A2",
-      "tag": "travel"
-    },
-    "alors": {
-      "french": "alors",
-      "english": "so",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "arrête": {
-      "french": "arrêter",
-      "english": "stops",
-      "level": "A1",
-      "tag": "general"
-    },
-    "tous": {
-      "french": "tout",
-      "english": "all; every (tous les jours = every day)",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "restent": {
-      "french": "rester",
-      "english": "stay; remain",
-      "level": "A1",
-      "tag": "verbs"
-    },
-    "au": {
-      "french": "au (à + le)",
-      "english": "to the; at the",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "sol": {
-      "french": "le sol",
-      "english": "ground",
-      "level": "A1",
-      "tag": "general"
-    },
-    "pendant": {
-      "french": "pendant",
-      "english": "for; during",
-      "level": "A1",
-      "tag": "time"
-    },
-    "environ": {
-      "french": "environ",
-      "english": "about; approximately",
-      "level": "A1",
-      "tag": "general"
-    },
-    "heures": {
-      "french": "l'heure",
-      "english": "hour; o'clock",
-      "level": "A1",
-      "tag": "time"
-    },
-    "ensuite": {
-      "french": "ensuite",
-      "english": "next; then",
-      "level": "A1",
-      "tag": "general"
-    },
-    "beaucoup": {
-      "french": "beaucoup",
-      "english": "a lot; many (beaucoup de)",
-      "level": "A1",
-      "tag": "general"
-    },
-    "vols": {
-      "french": "le vol",
-      "english": "flights",
-      "level": "A1",
-      "tag": "transport"
-    },
-    "annulés": {
-      "french": "annuler",
-      "english": "cancelled",
-      "level": "A2",
-      "tag": "transport"
-    },
-    "selon": {
-      "french": "selon",
-      "english": "according to",
-      "level": "A2",
-      "tag": "general"
-    },
-    "étude": {
-      "french": "l'étude",
-      "english": "study; analysis",
-      "level": "A2",
-      "tag": "general"
-    },
-    "vingt": {
-      "french": "vingt",
-      "english": "twenty",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "mille": {
-      "french": "mille",
-      "english": "thousand (mille neuf cent = nineteen hundred)",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "jours": {
-      "french": "le jour",
-      "english": "days",
-      "level": "A1",
-      "tag": "time"
-    },
-    "milliers": {
-      "french": "le millier",
-      "english": "thousands",
-      "level": "A1",
-      "tag": "general"
-    },
-    "voyageurs": {
-      "french": "le voyageur",
-      "english": "travelers",
-      "level": "A2",
-      "tag": "travel"
-    },
-    "l'aéroport": {
-      "french": "l'aéroport",
-      "english": "airport",
-      "level": "A1",
-      "tag": "travel"
-    },
-    "pourquoi": {
-      "french": "pourquoi",
-      "english": "why",
-      "level": "A1",
-      "tag": "general"
-    },
-    "cette": {
-      "french": "cette",
-      "english": "this",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "problème": {
-      "french": "le problème",
-      "english": "problem",
-      "level": "A1",
-      "tag": "general"
-    },
-    "vient": {
-      "french": "venir",
-      "english": "comes",
-      "level": "A1",
-      "tag": "general"
-    },
-    "d'un": {
-      "french": "de",
-      "english": "of a; (besoin d'un) need a",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "routeur": {
-      "french": "le routeur",
-      "english": "router (internet device)",
-      "level": "B1",
-      "tag": "technology"
-    },
-    "petite": {
-      "french": "petit",
-      "english": "small; little",
-      "level": "A1",
-      "tag": "general"
-    },
-    "machine": {
-      "french": "la machine",
-      "english": "machine",
-      "level": "A1",
-      "tag": "general"
-    },
-    "pour": {
-      "french": "pour",
-      "english": "for; in order to",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "internet": {
-      "french": "internet",
-      "english": "internet",
-      "level": "A1",
-      "tag": "internet"
-    },
-    "ce": {
-      "french": "ce",
-      "english": "this; it (ce sont = they are)",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "l'arkansas": {
-      "french": "l'Arkansas",
-      "english": "(name) Arkansas, a US state",
-      "level": "A1",
-      "tag": "places"
-    },
-    "l'installation": {
-      "french": "l'installation",
-      "english": "installation; setup",
-      "level": "A2",
-      "tag": "technology"
-    },
-    "mauvaise": {
-      "french": "mauvais",
-      "english": "bad",
-      "level": "A1",
-      "tag": "description"
-    },
-    "envoie": {
-      "french": "envoyer",
-      "english": "sends",
-      "level": "A1",
-      "tag": "communication"
-    },
-    "trop": {
-      "french": "trop",
-      "english": "too (too much)",
-      "level": "A1",
-      "tag": "general"
-    },
-    "données": {
-      "french": "les données",
-      "english": "data",
-      "level": "A2",
-      "tag": "technology"
-    },
-    "plein": {
-      "french": "plein",
-      "english": "full",
-      "level": "A1",
-      "tag": "general"
-    },
-    "s'arrête": {
-      "french": "s'arrêter",
-      "english": "stops",
-      "level": "A1",
-      "tag": "general"
-    },
-    "mercredi": {
-      "french": "le mercredi",
-      "english": "Wednesday",
-      "level": "A1",
-      "tag": "time"
-    },
-    "ministre": {
-      "french": "le ministre",
-      "english": "minister (government secretary)",
-      "level": "A2",
-      "tag": "politics"
-    },
-    "transports": {
-      "french": "les transports",
-      "english": "transportation; transit",
-      "level": "A1",
-      "tag": "general"
-    },
-    "parle": {
-      "french": "parler",
-      "english": "speaks; talks",
-      "level": "A2",
-      "tag": "general"
-    },
-    "devant": {
-      "french": "devant",
-      "english": "in front of; before",
-      "level": "A1",
-      "tag": "places"
-    },
-    "sénateurs": {
-      "french": "le sénateur",
-      "english": "senators",
-      "level": "A2",
-      "tag": "politics"
-    },
-    "s'appelle": {
-      "french": "s'appeler",
-      "english": "is called; is named",
-      "level": "A1",
-      "tag": "general"
-    },
-    "sean": {
-      "french": "Sean",
-      "english": "(name) Sean Duffy, US Transportation Secretary",
-      "level": "A1",
-      "tag": "names"
-    },
-    "duffy": {
-      "french": "Duffy",
-      "english": "(name) Sean Duffy",
-      "level": "A1",
-      "tag": "names"
-    },
-    "dit": {
-      "french": "dire",
-      "english": "says; said",
-      "level": "A1",
-      "tag": "general"
-    },
-    "faute": {
-      "french": "la faute",
-      "english": "fault; blame",
-      "level": "A2",
-      "tag": "general"
-    },
-    "entreprise": {
-      "french": "l'entreprise",
-      "english": "company; business",
-      "level": "A2",
-      "tag": "business"
-    },
-    "privée": {
-      "french": "privé",
-      "english": "private",
-      "level": "A2",
-      "tag": "news"
-    },
-    "l3harris": {
-      "french": "L3Harris",
-      "english": "(name) L3Harris, a US defense and tech company",
-      "level": "A1",
-      "tag": "business"
-    },
-    "s'occupe": {
-      "french": "s'occuper de",
-      "english": "takes care of; runs",
-      "level": "A2",
-      "tag": "general"
-    },
-    "mais": {
-      "french": "mais",
-      "english": "but",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "aussi": {
-      "french": "aussi",
-      "english": "also; too",
-      "level": "A1",
-      "tag": "general"
-    },
-    "doit": {
-      "french": "devoir",
-      "english": "must; has to",
-      "level": "A2",
-      "tag": "general"
-    },
-    "mieux": {
-      "french": "mieux",
-      "english": "better",
-      "level": "A1",
-      "tag": "general"
-    },
-    "surveiller": {
-      "french": "surveiller",
-      "english": "to watch over; to monitor",
-      "level": "A2",
-      "tag": "general"
-    },
-    "cet": {
-      "french": "ce",
-      "english": "this (before a vowel)",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "incident": {
-      "french": "l'incident",
-      "english": "incident",
-      "level": "A2",
-      "tag": "general"
-    },
-    "va": {
-      "french": "aller",
-      "english": "is going to (ne va pas = is not going to)",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "recommencer": {
-      "french": "recommencer",
-      "english": "to start again",
-      "level": "A1",
-      "tag": "general"
-    },
-    "posent": {
-      "french": "poser",
-      "english": "ask (poser une question = to ask a question)",
-      "level": "A2",
-      "tag": "general"
-    },
-    "questions": {
-      "french": "la question",
-      "english": "questions",
-      "level": "A1",
-      "tag": "general"
-    },
-    "faire": {
-      "french": "faire",
-      "english": "to do",
-      "level": "A1",
-      "tag": "general"
-    },
-    "travail": {
-      "french": "le travail",
-      "english": "work",
-      "level": "A1",
-      "tag": "general"
-    },
-    "sénatrice": {
-      "french": "une sénatrice",
-      "english": "senator (woman)",
-      "level": "A1",
-      "tag": "politics"
-    },
-    "peut": {
-      "french": "pouvoir",
-      "english": "can; may",
-      "level": "A1",
-      "tag": "general"
-    },
-    "accuser": {
-      "french": "accuser",
-      "english": "to accuse; to charge",
-      "level": "A2",
-      "tag": "politics"
-    },
-    "seulement": {
-      "french": "seulement",
-      "english": "only",
-      "level": "A1",
-      "tag": "general"
-    },
-    "l'entreprise": {
-      "french": "l'entreprise",
-      "english": "the company",
-      "level": "A2",
-      "tag": "economy"
-    },
-    "deuxième": {
-      "french": "deuxième",
-      "english": "second",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "bitcoin": {
-      "french": "le bitcoin",
-      "english": "bitcoin",
-      "level": "A2",
-      "tag": "economy"
-    },
-    "tombe": {
-      "french": "tomber",
-      "english": "falls; drops",
-      "level": "A1",
-      "tag": "economy"
-    },
-    "monnaie": {
-      "french": "la monnaie",
-      "english": "currency; money",
-      "level": "A2",
-      "tag": "economy"
-    },
-    "numérique": {
-      "french": "numérique",
-      "english": "digital",
-      "level": "A2",
-      "tag": "technology"
-    },
-    "toucher": {
-      "french": "toucher",
-      "english": "to touch",
-      "level": "A1",
-      "tag": "general"
-    },
-    "existe": {
-      "french": "exister",
-      "english": "exists",
-      "level": "A1",
-      "tag": "verbs"
-    },
-    "sur": {
-      "french": "sur",
-      "english": "on; about",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "ordinateurs": {
-      "french": "un ordinateur",
-      "english": "computers",
-      "level": "A1",
-      "tag": "technology"
-    },
-    "vaut": {
-      "french": "valoir",
-      "english": "is worth",
-      "level": "A2",
-      "tag": "economy"
-    },
-    "plus": {
-      "french": "plus",
-      "english": "more",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "cinquante-neuf": {
-      "french": "cinquante-neuf",
-      "english": "fifty-nine",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "dollars": {
-      "french": "le dollar",
-      "english": "dollars",
-      "level": "A1",
-      "tag": "economy"
-    },
-    "jeudi": {
-      "french": "jeudi",
-      "english": "Thursday",
-      "level": "A1",
-      "tag": "time"
-    },
-    "matin": {
-      "french": "le matin",
-      "english": "morning",
-      "level": "A1",
-      "tag": "time"
-    },
-    "cinquante": {
-      "french": "cinquante",
-      "english": "fifty",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "baisse": {
-      "french": "la baisse",
-      "english": "drop; fall",
-      "level": "A2",
-      "tag": "economy"
-    },
-    "presque": {
-      "french": "presque",
-      "english": "almost; nearly",
-      "level": "A1",
-      "tag": "general"
-    },
-    "quinze": {
-      "french": "quinze",
-      "english": "fifteen",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "cent": {
-      "french": "cent",
-      "english": "hundred",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "prix": {
-      "french": "le prix",
-      "english": "price",
-      "level": "A1",
-      "tag": "economy"
-    },
-    "bas": {
-      "french": "bas",
-      "english": "low",
-      "level": "A2",
-      "tag": "general"
-    },
-    "depuis": {
-      "french": "depuis",
-      "english": "since; for (time)",
-      "level": "A1",
-      "tag": "time"
-    },
-    "ans": {
-      "french": "un an",
-      "english": "years (à seize ans = at sixteen)",
-      "level": "A1",
-      "tag": "time"
-    },
-    "tard": {
-      "french": "tard",
-      "english": "late",
-      "level": "A1",
-      "tag": "time"
-    },
-    "remonte": {
-      "french": "remonter",
-      "english": "goes back up",
-      "level": "A2",
-      "tag": "economy"
-    },
-    "peu": {
-      "french": "un peu",
-      "english": "a little",
-      "level": "A1",
-      "tag": "general"
-    },
-    "cause": {
-      "french": "la cause",
-      "english": "cause (à cause de = because of)",
-      "level": "A2",
-      "tag": "grammar"
-    },
-    "message": {
-      "french": "un message",
-      "english": "message",
-      "level": "A1",
-      "tag": "general"
-    },
-    "gouvernement": {
-      "french": "le gouvernement",
-      "english": "government",
-      "level": "A2",
-      "tag": "politics"
-    },
-    "américain": {
-      "french": "américain",
-      "english": "American (football américain = American football)",
-      "level": "A1",
-      "tag": "sport"
-    },
-    "chiffrement": {
-      "french": "le chiffrement",
-      "english": "encryption",
-      "level": "B2",
-      "tag": "technology"
-    },
-    "protège": {
-      "french": "protéger",
-      "english": "protects",
-      "level": "A2",
-      "tag": "health"
-    },
-    "secrets": {
-      "french": "le secret",
-      "english": "secrets",
-      "level": "A2",
-      "tag": "general"
-    },
-    "par": {
-      "french": "par",
-      "english": "by; through",
-      "level": "A1",
-      "tag": "basic"
-    },
-    "exemple": {
-      "french": "un exemple",
-      "english": "example (par exemple = for example)",
-      "level": "A1",
-      "tag": "general"
-    },
-    "mots": {
-      "french": "le mot",
-      "english": "words (mots de passe = passwords)",
-      "level": "A1",
-      "tag": "technology"
-    },
-    "passe": {
-      "french": "le mot de passe",
-      "english": "(mots de passe) passwords",
-      "level": "A2",
-      "tag": "technology"
-    },
-    "l'argent": {
-      "french": "l'argent",
-      "english": "the money",
-      "level": "A1",
-      "tag": "economy"
-    },
-    "bitcoins": {
-      "french": "le bitcoin",
-      "english": "bitcoins",
-      "level": "A1",
-      "tag": "economy"
-    },
-    "l'intelligence": {
-      "french": "l'intelligence",
-      "english": "intelligence (l'intelligence artificielle = artificial intelligence)",
-      "level": "A2",
-      "tag": "technology"
-    },
-    "artificielle": {
-      "french": "artificiel",
-      "english": "artificial",
-      "level": "B1",
-      "tag": "technology"
-    },
-    "trouve": {
-      "french": "trouver",
-      "english": "finds",
-      "level": "A1",
-      "tag": "general"
-    },
-    "idées": {
-      "french": "une idée",
-      "english": "ideas",
-      "level": "A1",
-      "tag": "general"
-    },
-    "ces": {
-      "french": "ces",
-      "english": "these; those",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "peuvent": {
-      "french": "pouvoir",
-      "english": "can; may (they)",
-      "level": "A1",
-      "tag": "general"
-    },
-    "être": {
-      "french": "être",
-      "english": "to be",
-      "level": "A1",
-      "tag": "verbs"
-    },
-    "danger": {
-      "french": "le danger",
-      "english": "danger",
-      "level": "A1",
-      "tag": "general"
-    },
-    "demande": {
-      "french": "demander",
-      "english": "asks (for)",
-      "level": "A1",
-      "tag": "general"
-    },
-    "changer": {
-      "french": "changer",
-      "english": "to change",
-      "level": "A1",
-      "tag": "verbs"
-    },
-    "vite": {
-      "french": "vite",
-      "english": "fast; quickly",
-      "level": "A1",
-      "tag": "general"
-    },
-    "faut": {
-      "french": "falloir",
-      "english": "must (il faut = one must; you need to)",
-      "level": "A1",
-      "tag": "general"
-    },
-    "nouveau": {
-      "french": "nouveau",
-      "english": "new",
-      "level": "A1",
-      "tag": "general"
-    },
-    "fort": {
-      "french": "fort",
-      "english": "strong",
-      "level": "A1",
-      "tag": "general"
-    },
-    "grandes": {
-      "french": "grand",
-      "english": "big; large",
-      "level": "A1",
-      "tag": "description"
-    },
-    "entreprises": {
-      "french": "l'entreprise",
-      "english": "companies; businesses",
-      "level": "A2",
-      "tag": "economy"
-    },
-    "d'accord": {
-      "french": "d'accord",
-      "english": "agree (être d'accord = to agree); okay",
-      "level": "A1",
-      "tag": "general"
-    },
-    "google": {
-      "french": "Google",
-      "english": "(name) Google",
-      "level": "A1",
-      "tag": "names"
-    },
-    "apple": {
-      "french": "Apple",
-      "english": "(name) Apple, the company",
-      "level": "A1",
-      "tag": "names"
-    },
-    "microsoft": {
-      "french": "Microsoft",
-      "english": "(name) Microsoft",
-      "level": "A1",
-      "tag": "names"
-    },
-    "autre": {
-      "french": "autre",
-      "english": "other; another",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "n'y": {
-      "french": "ne ... y",
-      "english": "(il n'y a pas) there is not / there are not",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "immédiat": {
-      "french": "immédiat",
-      "english": "immediate",
-      "level": "A2",
-      "tag": "general"
-    },
-    "experts": {
-      "french": "l'expert",
-      "english": "experts",
-      "level": "A2",
-      "tag": "general"
-    },
-    "disent": {
-      "french": "dire",
-      "english": "say",
-      "level": "A1",
-      "tag": "verbs"
-    },
-    "n'est": {
-      "french": "être",
-      "english": "is not",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "gens": {
-      "french": "les gens",
-      "english": "people",
-      "level": "A1",
-      "tag": "society"
-    },
-    "ont": {
-      "french": "avoir",
-      "english": "have",
-      "level": "A1",
-      "tag": "verbs"
-    },
-    "peur": {
-      "french": "la peur",
-      "english": "fear (avoir peur = to be afraid)",
-      "level": "A1",
-      "tag": "feelings"
-    },
-    "vendent": {
-      "french": "vendre",
-      "english": "(they) sell",
-      "level": "A1",
-      "tag": "general"
-    },
-    "leurs": {
-      "french": "leur",
-      "english": "their (plural)",
-      "level": "A1",
-      "tag": "general"
-    },
-    "troisième": {
-      "french": "troisième",
-      "english": "third",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "budget": {
-      "french": "le budget",
-      "english": "budget",
-      "level": "A1",
-      "tag": "economy"
-    },
-    "congrès": {
-      "french": "le Congrès",
-      "english": "Congress",
-      "level": "A2",
-      "tag": "politics"
-    },
-    "sénat": {
-      "french": "le Sénat",
-      "english": "Senate",
-      "level": "A2",
-      "tag": "politics"
-    },
-    "chambre": {
-      "french": "la Chambre",
-      "english": "the House (of Representatives)",
-      "level": "A1",
-      "tag": "politics"
-    },
-    "représentants": {
-      "french": "un représentant",
-      "english": "representatives",
-      "level": "A2",
-      "tag": "politics"
-    },
-    "vote": {
-      "french": "voter",
-      "english": "votes",
-      "level": "A1",
-      "tag": "politics"
-    },
-    "l'état": {
-      "french": "l'État",
-      "english": "the State; the government",
-      "level": "A1",
-      "tag": "politics"
-    },
-    "date": {
-      "french": "la date",
-      "english": "date",
-      "level": "A1",
-      "tag": "time"
-    },
-    "limite": {
-      "french": "la date limite",
-      "english": "limit (date limite = deadline)",
-      "level": "A2",
-      "tag": "politics"
-    },
-    "onze": {
-      "french": "onze",
-      "english": "eleven",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "avant": {
-      "french": "avant",
-      "english": "before; ahead of",
-      "level": "A1",
-      "tag": "time"
-    },
-    "voter": {
-      "french": "voter",
-      "english": "to vote",
-      "level": "A1",
-      "tag": "elections"
-    },
-    "sinon": {
-      "french": "sinon",
-      "english": "otherwise; if not",
-      "level": "A2",
-      "tag": "general"
-    },
-    "fermeture": {
-      "french": "la fermeture",
-      "english": "closing; closure",
-      "level": "B1",
-      "tag": "city"
-    },
-    "bureaux": {
-      "french": "le bureau",
-      "english": "offices (bureaux de poste = post offices)",
-      "level": "A1",
-      "tag": "general"
-    },
-    "ferment": {
-      "french": "fermer",
-      "english": "(they) close",
-      "level": "A1",
-      "tag": "general"
-    },
-    "d'employés": {
-      "french": "l'employé",
-      "english": "(of) employees; workers",
-      "level": "A1",
-      "tag": "work"
-    },
-    "reçoivent": {
-      "french": "recevoir",
-      "english": "receive; get",
-      "level": "A2",
-      "tag": "verbs"
-    },
-    "leur": {
-      "french": "leur",
-      "english": "their",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "salaire": {
-      "french": "le salaire",
-      "english": "salary; pay",
-      "level": "A2",
-      "tag": "money"
-    },
-    "semaine": {
-      "french": "la semaine",
-      "english": "week",
-      "level": "A1",
-      "tag": "time"
-    },
-    "l'iran": {
-      "french": "l'Iran",
-      "english": "(name) Iran",
-      "level": "A1",
-      "tag": "names"
-    },
-    "guerre": {
-      "french": "la guerre",
-      "english": "war",
-      "level": "A2",
-      "tag": "war"
-    },
-    "contre": {
-      "french": "contre",
-      "english": "against",
-      "level": "A1",
-      "tag": "basic"
-    },
-    "démocrates": {
-      "french": "un démocrate",
-      "english": "Democrats",
-      "level": "A2",
-      "tag": "politics"
-    },
-    "veulent": {
-      "french": "vouloir",
-      "english": "want",
-      "level": "A1",
-      "tag": "verbs"
-    },
-    "règle": {
-      "french": "la règle",
-      "english": "rule",
-      "level": "A2",
-      "tag": "general"
-    },
-    "ils": {
-      "french": "ils",
-      "english": "they",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "limiter": {
-      "french": "limiter",
-      "english": "to limit",
-      "level": "A2",
-      "tag": "politics"
-    },
-    "attaques": {
-      "french": "l'attaque",
-      "english": "attacks",
-      "level": "A2",
-      "tag": "war"
-    },
-    "eux": {
-      "french": "eux",
-      "english": "them",
-      "level": "A1",
-      "tag": "general"
-    },
-    "d'abord": {
-      "french": "d'abord",
-      "english": "first; first of all",
-      "level": "A2",
-      "tag": "time"
-    },
-    "dire": {
-      "french": "dire",
-      "english": "to say",
-      "level": "A1",
-      "tag": "verbs"
-    },
-    "oui": {
-      "french": "oui",
-      "english": "yes",
-      "level": "A1",
-      "tag": "general"
-    },
-    "défendre": {
-      "french": "défendre",
-      "english": "to defend; to protect",
-      "level": "A2",
-      "tag": "military"
-    },
-    "soldats": {
-      "french": "le soldat",
-      "english": "soldiers",
-      "level": "A2",
-      "tag": "military"
-    },
-    "reste": {
-      "french": "rester",
-      "english": "stays; remains",
-      "level": "A1",
-      "tag": "general"
-    },
-    "républicains": {
-      "french": "un républicain",
-      "english": "Republicans",
-      "level": "A2",
-      "tag": "politics"
-    },
-    "chef": {
-      "french": "le chef",
-      "english": "leader; head",
-      "level": "A1",
-      "tag": "politics"
-    },
-    "john": {
-      "french": "John",
-      "english": "(name) John Thune",
-      "level": "A1",
-      "tag": "names"
-    },
-    "thune": {
-      "french": "Thune",
-      "english": "(name) John Thune",
-      "level": "A1",
-      "tag": "names"
-    },
-    "priorité": {
-      "french": "la priorité",
-      "english": "priority",
-      "level": "B1",
-      "tag": "politics"
-    },
-    "garder": {
-      "french": "garder",
-      "english": "to keep",
-      "level": "A2",
-      "tag": "general"
-    },
-    "ouvert": {
-      "french": "ouvert",
-      "english": "open",
-      "level": "A1",
-      "tag": "general"
-    },
-    "je": {
-      "french": "je",
-      "english": "I",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "veux": {
-      "french": "vouloir",
-      "english": "(I) want",
-      "level": "A1",
-      "tag": "general"
-    },
-    "parler": {
-      "french": "parler",
-      "english": "to talk; to speak",
-      "level": "A1",
-      "tag": "communication"
-    },
-    "moment": {
-      "french": "le moment",
-      "english": "moment",
-      "level": "A1",
-      "tag": "general"
-    },
-    "d'experts": {
-      "french": "l'expert",
-      "english": "of experts",
-      "level": "A2",
-      "tag": "general"
-    },
-    "pensent": {
-      "french": "penser",
-      "english": "(they) think",
-      "level": "A1",
-      "tag": "general"
-    },
-    "solution": {
-      "french": "une solution",
-      "english": "solution",
-      "level": "A1",
-      "tag": "general"
-    },
-    "courte": {
-      "french": "court",
-      "english": "short",
-      "level": "A1",
-      "tag": "general"
-    },
-    "c'est-à-dire": {
-      "french": "c'est-à-dire",
-      "english": "that is to say; in other words",
-      "level": "A2",
-      "tag": "general"
-    },
-    "petit": {
-      "french": "petit",
-      "english": "small",
-      "level": "A1",
-      "tag": "general"
-    },
-    "quelques": {
-      "french": "quelques",
-      "english": "a few; some",
-      "level": "A1",
-      "tag": "general"
-    },
-    "semaines": {
-      "french": "la semaine",
-      "english": "weeks",
-      "level": "A1",
-      "tag": "time"
-    },
-    "quatrième": {
-      "french": "quatrième",
-      "english": "fourth",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "maintenant": {
-      "french": "maintenant",
-      "english": "now",
-      "level": "A1",
-      "tag": "time"
-    },
-    "musée": {
-      "french": "le musée",
-      "english": "museum",
-      "level": "A1",
-      "tag": "culture"
-    },
-    "d'orsay": {
-      "french": "Orsay",
-      "english": "(name) musée d'Orsay",
-      "level": "A1",
-      "tag": "name"
-    },
-    "tableau": {
-      "french": "le tableau",
-      "english": "painting",
-      "level": "A1",
-      "tag": "art"
-    },
-    "grand": {
-      "french": "grand",
-      "english": "big; large",
-      "level": "A1",
-      "tag": "general"
-    },
-    "bord": {
-      "french": "le bord",
-      "english": "edge (au bord de la mer = by the sea)",
-      "level": "A2",
-      "tag": "general"
-    },
-    "seine": {
-      "french": "la Seine",
-      "english": "(name) the Seine river",
-      "level": "A1",
-      "tag": "places"
-    },
-    "boulevard": {
-      "french": "le boulevard",
-      "english": "boulevard; avenue",
-      "level": "A1",
-      "tag": "places"
-    },
-    "vu": {
-      "french": "voir",
-      "english": "seen",
-      "level": "A1",
-      "tag": "general"
-    },
-    "d'en": {
-      "french": "d'en haut",
-      "english": "(d'en haut) from above",
-      "level": "A2",
-      "tag": "general"
-    },
-    "haut": {
-      "french": "haut",
-      "english": "high",
-      "level": "A1",
-      "tag": "description"
-    },
-    "peintre": {
-      "french": "le peintre",
-      "english": "painter",
-      "level": "A1",
-      "tag": "art"
-    },
-    "gustave": {
-      "french": "Gustave",
-      "english": "(name) Gustave Caillebotte",
-      "level": "A1",
-      "tag": "art"
-    },
-    "caillebotte": {
-      "french": "Caillebotte",
-      "english": "(name) Gustave Caillebotte, French painter",
-      "level": "A1",
-      "tag": "art"
-    },
-    "peint": {
-      "french": "peindre",
-      "english": "paints",
-      "level": "A2",
-      "tag": "art"
-    },
-    "huit": {
-      "french": "huit",
-      "english": "eight",
-      "level": "A1",
-      "tag": "general"
-    },
-    "quatre-vingts": {
-      "french": "quatre-vingts",
-      "english": "eighty",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "montre": {
-      "french": "montrer",
-      "english": "shows",
-      "level": "A1",
-      "tag": "general"
-    },
-    "haussmann": {
-      "french": "Haussmann",
-      "english": "(name) boulevard Haussmann, a big Paris street",
-      "level": "A1",
-      "tag": "places"
-    },
-    "regarde": {
-      "french": "regarder",
-      "english": "looks at",
-      "level": "A1",
-      "tag": "actions"
-    },
-    "rue": {
-      "french": "la rue",
-      "english": "street",
-      "level": "A1",
-      "tag": "general"
-    },
-    "son": {
-      "french": "son",
-      "english": "his; her; its",
-      "level": "A1",
-      "tag": "general"
-    },
-    "balcon": {
-      "french": "le balcon",
-      "english": "balcony",
-      "level": "A1",
-      "tag": "home"
-    },
-    "voit": {
-      "french": "voir",
-      "english": "sees (on voit = you can see)",
-      "level": "A1",
-      "tag": "general"
-    },
-    "arbres": {
-      "french": "l'arbre",
-      "english": "trees",
-      "level": "A1",
-      "tag": "general"
-    },
-    "coûte": {
-      "french": "coûter",
-      "english": "costs",
-      "level": "A1",
-      "tag": "economy"
-    },
-    "sept": {
-      "french": "sept",
-      "english": "seven",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "millions": {
-      "french": "le million",
-      "english": "millions",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "euros": {
-      "french": "l'euro",
-      "english": "euros",
-      "level": "A1",
-      "tag": "economy"
-    },
-    "paie": {
-      "french": "payer",
-      "english": "pays",
-      "level": "A1",
-      "tag": "money"
-    },
-    "banque": {
-      "french": "la banque",
-      "english": "bank",
-      "level": "A1",
-      "tag": "economy"
-    },
-    "française": {
-      "french": "français",
-      "english": "French (feminine)",
-      "level": "A1",
-      "tag": "general"
-    },
-    "société": {
-      "french": "la Société Générale",
-      "english": "(name) Société Générale, a French bank",
-      "level": "A1",
-      "tag": "business"
-    },
-    "générale": {
-      "french": "la Société Générale",
-      "english": "(name) Société Générale, a French bank",
-      "level": "A1",
-      "tag": "business"
-    },
-    "donne": {
-      "french": "donner",
-      "english": "gives",
-      "level": "A1",
-      "tag": "general"
-    },
-    "bureau": {
-      "french": "le bureau",
-      "english": "office",
-      "level": "A1",
-      "tag": "work"
-    },
-    "même": {
-      "french": "même",
-      "english": "same; even",
-      "level": "A1",
-      "tag": "general"
-    },
-    "que": {
-      "french": "que",
-      "english": "that; (parce que) because",
-      "level": "A1",
-      "tag": "general"
-    },
-    "france": {
-      "french": "la France",
-      "english": "(name) France",
-      "level": "A1",
-      "tag": "names"
-    },
-    "trésor": {
-      "french": "le trésor",
-      "english": "treasure (trésor national = national treasure)",
-      "level": "A2",
-      "tag": "art"
-    },
-    "national": {
-      "french": "national",
-      "english": "national",
-      "level": "A2",
-      "tag": "government"
-    },
-    "quitter": {
-      "french": "quitter",
-      "english": "to leave",
-      "level": "B1",
-      "tag": "money"
-    },
-    "public": {
-      "french": "le public",
-      "english": "the public",
-      "level": "A2",
-      "tag": "general"
-    },
-    "dix-neuf": {
-      "french": "dix-neuf",
-      "english": "nineteen",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "tableaux": {
-      "french": "le tableau",
-      "english": "paintings",
-      "level": "A1",
-      "tag": "art"
-    },
-    "année": {
-      "french": "l'année",
-      "english": "year",
-      "level": "A1",
-      "tag": "time"
-    },
-    "quarante": {
-      "french": "quarante",
-      "english": "forty",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "week-end": {
-      "french": "le week-end",
-      "english": "weekend",
-      "level": "A1",
-      "tag": "time"
-    },
-    "anniversaire": {
-      "french": "l'anniversaire",
-      "english": "anniversary; birthday",
-      "level": "A1",
-      "tag": "general"
-    },
-    "concerts": {
-      "french": "le concert",
-      "english": "concerts",
-      "level": "A1",
-      "tag": "culture"
-    },
-    "ateliers": {
-      "french": "l'atelier",
-      "english": "workshops",
-      "level": "A2",
-      "tag": "culture"
-    },
-    "d'activités": {
-      "french": "l'activité",
-      "english": "(of) activities",
-      "level": "A1",
-      "tag": "general"
-    },
-    "gratuites": {
-      "french": "gratuit",
-      "english": "free (no cost)",
-      "level": "A1",
-      "tag": "money"
-    },
-    "cinquième": {
-      "french": "cinquième",
-      "english": "fifth",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "encore": {
-      "french": "encore",
-      "english": "again; still",
-      "level": "A1",
-      "tag": "time"
-    },
-    "noël": {
-      "french": "Noël",
-      "english": "Christmas",
-      "level": "A1",
-      "tag": "holidays"
-    },
-    "l'hôtel": {
-      "french": "l'Hôtel de Ville",
-      "english": "(Hôtel de Ville) Paris city hall",
-      "level": "A1",
-      "tag": "city"
-    },
-    "ville": {
-      "french": "une ville",
-      "english": "city; town",
-      "level": "A2",
-      "tag": "general"
-    },
-    "ouvre": {
-      "french": "ouvrir",
-      "english": "opens",
-      "level": "A1",
-      "tag": "general"
-    },
-    "mairie": {
-      "french": "la mairie",
-      "english": "city hall",
-      "level": "A2",
-      "tag": "city"
-    },
-    "jusqu'au": {
-      "french": "jusqu'à",
-      "english": "until (the)",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "janvier": {
-      "french": "janvier",
-      "english": "January",
-      "level": "A1",
-      "tag": "time"
-    },
-    "chalets": {
-      "french": "le chalet",
-      "english": "chalets; wooden huts",
-      "level": "A2",
-      "tag": "shopping"
-    },
-    "bois": {
-      "french": "le bois",
-      "english": "wood (en bois = wooden)",
-      "level": "A2",
-      "tag": "materials"
-    },
-    "vend": {
-      "french": "vendre",
-      "english": "sells (on vend = they sell)",
-      "level": "A1",
-      "tag": "shopping"
-    },
-    "cadeaux": {
-      "french": "le cadeau",
-      "english": "gifts; presents",
-      "level": "A1",
-      "tag": "holidays"
-    },
-    "choses": {
-      "french": "une chose",
-      "english": "things",
-      "level": "A1",
-      "tag": "general"
-    },
-    "manger": {
-      "french": "manger",
-      "english": "to eat",
-      "level": "A1",
-      "tag": "food"
-    },
-    "l'entrée": {
-      "french": "l'entrée",
-      "english": "entry; admission",
-      "level": "A1",
-      "tag": "general"
-    },
-    "gratuite": {
-      "french": "gratuit",
-      "english": "free (no cost)",
-      "level": "A1",
-      "tag": "general"
-    },
-    "marchés": {
-      "french": "le marché",
-      "english": "markets",
-      "level": "A1",
-      "tag": "shopping"
-    },
-    "champs-élysées": {
-      "french": "les Champs-Élysées",
-      "english": "(name) the Champs-Élysées avenue",
-      "level": "A1",
-      "tag": "paris"
-    },
-    "là-bas": {
-      "french": "là-bas",
-      "english": "over there",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "cents": {
-      "french": "cent",
-      "english": "hundred",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "patinoire": {
-      "french": "la patinoire",
-      "english": "ice rink",
-      "level": "B1",
-      "tag": "paris"
-    },
-    "piste": {
-      "french": "la piste",
-      "english": "track; surface (piste de glace = ice surface)",
-      "level": "A2",
-      "tag": "sports"
-    },
-    "glace": {
-      "french": "la glace",
-      "english": "ice",
-      "level": "A1",
-      "tag": "sports"
-    },
-    "patiner": {
-      "french": "patiner",
-      "english": "to skate",
-      "level": "A2",
-      "tag": "general"
-    },
-    "soir": {
-      "french": "le soir",
-      "english": "evening (le soir = in the evening; ce soir = tonight)",
-      "level": "A1",
-      "tag": "time"
-    },
-    "louvre": {
-      "french": "le Louvre",
-      "english": "(name) the Louvre museum",
-      "level": "A1",
-      "tag": "places"
-    },
-    "gratuit": {
-      "french": "gratuit",
-      "english": "free (no cost)",
-      "level": "A1",
-      "tag": "general"
-    },
-    "après": {
-      "french": "après",
-      "english": "after",
-      "level": "A1",
-      "tag": "time"
-    },
-    "dix-huit": {
-      "french": "dix-huit",
-      "english": "eighteen",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "premier": {
-      "french": "premier",
-      "english": "first (le premier décembre = December first)",
-      "level": "A1",
-      "tag": "numbers"
-    },
-    "chaque": {
-      "french": "chaque",
-      "english": "each; every",
-      "level": "A1",
-      "tag": "general"
-    },
-    "mois": {
-      "french": "le mois",
-      "english": "month",
-      "level": "A1",
-      "tag": "general"
-    },
-    "réserver": {
-      "french": "réserver",
-      "english": "to book; to reserve",
-      "level": "A1",
-      "tag": "travel"
-    },
-    "attention": {
-      "french": "attention",
-      "english": "watch out; careful",
-      "level": "A1",
-      "tag": "general"
-    },
-    "fait": {
-      "french": "faire",
-      "english": "does; makes (il fait froid = it is cold)",
-      "level": "A1",
-      "tag": "general"
-    },
-    "froid": {
-      "french": "froid",
-      "english": "cold",
-      "level": "A1",
-      "tag": "general"
-    },
-    "gris": {
-      "french": "gris",
-      "english": "gray",
-      "level": "A1",
-      "tag": "colors"
-    },
-    "dimanche": {
-      "french": "le dimanche",
-      "english": "Sunday",
-      "level": "A1",
-      "tag": "time"
-    },
-    "peut-être": {
-      "french": "peut-être",
-      "english": "maybe; perhaps",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "gel": {
-      "french": "le gel",
-      "english": "frost",
-      "level": "A2",
-      "tag": "weather"
-    },
-    "autour": {
-      "french": "autour de",
-      "english": "around",
-      "level": "A2",
-      "tag": "grammar"
-    },
-    "mettez": {
-      "french": "mettre",
-      "english": "put on (wear)",
-      "level": "A1",
-      "tag": "clothes"
-    },
-    "manteau": {
-      "french": "un manteau",
-      "english": "coat",
-      "level": "A1",
-      "tag": "general"
-    },
-    "chaud": {
-      "french": "chaud",
-      "english": "warm; hot",
-      "level": "A1",
-      "tag": "weather"
-    },
-    "voilà": {
-      "french": "voilà",
-      "english": "there you go; that's it",
-      "level": "A1",
-      "tag": "general"
-    },
-    "tout": {
-      "french": "tout",
-      "english": "everything; all",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "résumé": {
-      "french": "un résumé",
-      "english": "summary",
-      "level": "A2",
-      "tag": "news"
-    },
-    "aux": {
-      "french": "aux (à + les)",
-      "english": "to the",
-      "level": "A1",
-      "tag": "grammar"
-    },
-    "fin": {
-      "french": "la fin",
-      "english": "end",
-      "level": "A1",
-      "tag": "general"
-    },
-    "merci": {
-      "french": "merci",
-      "english": "thank you",
-      "level": "A1",
-      "tag": "greetings"
-    },
-    "d'écouter": {
-      "french": "écouter",
-      "english": "(merci d'écouter) thanks for listening",
-      "level": "A1",
-      "tag": "general"
-    },
-    "demain": {
-      "french": "demain",
-      "english": "tomorrow",
-      "level": "A1",
-      "tag": "general"
-    }
+ "label": "Actualité américaine et parisienne • 5 décembre 2026 • Niveau A1",
+ "date": "2026-12-05",
+ "level": "A1",
+ "generated_at": "2026-12-05T05:55:00-05:00",
+ "vocabularyWords": [
+  "emplois",
+  "chômage",
+  "hausse",
+  "accord",
+  "tribunal",
+  "juge",
+  "bloque",
+  "magasin",
+  "habitants",
+  "usine",
+  "déchets",
+  "chaleur"
+ ],
+ "phrases": [
+  "Bonjour, et bienvenue.",
+  "Voici les nouvelles du jour, en français très simple.",
+  "Aujourd'hui, nous sommes le samedi cinq décembre.",
+  "Nous avons cinq nouvelles.",
+  "Trois nouvelles sont des États-Unis.",
+  "Deux nouvelles sont de Paris et de la région parisienne.",
+  "Écoutez bien.",
+  "On commence.",
+  "Première nouvelle : le travail aux États-Unis.",
+  "Chaque mois, le gouvernement américain compte les emplois.",
+  "Un emploi, c'est un travail avec un salaire.",
+  "Vendredi, le gouvernement donne les chiffres de novembre.",
+  "Les chiffres sont mauvais.",
+  "En novembre, il y a six mille emplois en moins.",
+  "Ce n'est pas beaucoup, mais c'est une surprise.",
+  "Les experts attendent une hausse.",
+  "Ils pensent à environ quatre-vingt-dix mille emplois en plus.",
+  "Mais non, il y a une petite baisse.",
+  "Il y a aussi une autre mauvaise nouvelle.",
+  "Le gouvernement corrige les chiffres de septembre et d'octobre.",
+  "Les nouveaux chiffres sont plus bas.",
+  "En septembre et en octobre, il y a soixante-dix-huit mille emplois en moins que prévu.",
+  "Mais il y a aussi une bonne nouvelle.",
+  "Le chômage est bas.",
+  "Le chômage, c'est quand une personne cherche un travail et ne trouve pas.",
+  "En novembre, le taux de chômage est de quatre pour cent.",
+  "C'est moins que l'année dernière.",
+  "Pourtant, pour les chômeurs, la vie est difficile.",
+  "Beaucoup de chômeurs cherchent un travail pendant plus de six mois.",
+  "Selon le site Indeed, c'est un record sans crise depuis mille neuf cent cinquante.",
+  "Les experts disent : beaucoup d'entreprises attendent.",
+  "Elles ne savent pas quoi faire, alors elles ne recrutent pas beaucoup.",
+  "Deuxième nouvelle : le budget et le Congrès.",
+  "Hier, nous avons parlé du budget.",
+  "Le Congrès doit voter le budget avant le jeudi onze décembre.",
+  "Sinon, il y a une fermeture du gouvernement.",
+  "Aujourd'hui, il y a une nouvelle un peu meilleure.",
+  "Des sénateurs républicains et démocrates parlent ensemble.",
+  "Ils disent : un accord est possible.",
+  "Le problème, c'est toujours la guerre contre l'Iran.",
+  "Les démocrates veulent limiter cette guerre dans le budget.",
+  "Maintenant, des républicains sont peut-être d'accord.",
+  "Le chef des républicains au Sénat est John Thune.",
+  "Il prépare un vote au début de la semaine prochaine.",
+  "Il dit : le texte de l'accord doit être prêt avant lundi.",
+  "Le budget peut aussi parler des agriculteurs et de l'armée.",
+  "Depuis le retour du président Trump en deux mille vingt-cinq, il y a trois fermetures du gouvernement.",
+  "Beaucoup de sénateurs ne veulent pas une quatrième fermeture.",
+  "Mais pour le moment, il n'y a pas de vote.",
+  "Troisième nouvelle : un grand arc à Washington.",
+  "Le président Trump veut construire un grand arc.",
+  "Un arc, c'est un monument, comme l'Arc de Triomphe à Paris.",
+  "L'arc doit être très haut, environ soixante-seize mètres.",
+  "Il doit être entre le Lincoln Memorial et le cimetière d'Arlington.",
+  "Mais des personnes ne sont pas d'accord.",
+  "Elles vont devant un tribunal.",
+  "Jeudi, une juge fédérale prend une décision.",
+  "La juge s'appelle Tanya Chutkan.",
+  "Elle bloque la construction de l'arc, pour le moment.",
+  "Ce n'est pas une décision finale.",
+  "Le tribunal va encore étudier le dossier.",
+  "Pour l'instant, il n'y a pas de date pour les travaux.",
+  "Quatrième nouvelle : maintenant, une nouvelle de Paris.",
+  "Le BHV est un grand magasin à Paris.",
+  "Il est dans le quartier du Marais, rue de Rivoli.",
+  "Il est en face de la mairie de Paris.",
+  "Dans ce magasin, on achète des vêtements, des meubles et des outils.",
+  "Le neuf novembre, le magasin ferme, à quatre heures de l'après-midi.",
+  "Les clients ne savent pas.",
+  "Pourquoi ?",
+  "D'abord, il y a un problème d'assurance.",
+  "Ensuite, il y a des travaux pour la sécurité contre le feu.",
+  "Le magasin reste fermé presque un mois.",
+  "Les employés reçoivent toujours leur salaire.",
+  "Il y a environ six cent soixante employés.",
+  "Selon le site Sortir à Paris, le magasin ouvre de nouveau aujourd'hui.",
+  "C'est une bonne nouvelle, trois semaines avant Noël.",
+  "Mais l'entreprise a de gros problèmes d'argent.",
+  "Le dix-huit décembre, il y a une audience au tribunal.",
+  "Le tribunal va décider de l'avenir du magasin.",
+  "Plusieurs personnes veulent acheter le magasin.",
+  "Cinquième nouvelle : un vote près de Paris.",
+  "Vitry-sur-Seine est une ville au sud de Paris.",
+  "Demain, dimanche, les habitants de Vitry votent.",
+  "Ils peuvent voter à partir de seize ans.",
+  "Le vote parle d'un grand projet.",
+  "Le projet s'appelle Thermo-sur-Seine.",
+  "C'est une usine pour brûler des déchets et du bois.",
+  "Avec la chaleur, l'usine chauffe des logements à Paris.",
+  "Selon les constructeurs, c'est plus de deux cent mille logements.",
+  "Aujourd'hui, Paris chauffe beaucoup de logements avec du gaz.",
+  "Paris veut moins de gaz.",
+  "L'usine coûte environ un milliard deux cents millions d'euros.",
+  "Elle doit commencer en deux mille trente et un.",
+  "Elle a trois cheminées de cent mètres.",
+  "Le maire de Vitry n'est pas d'accord avec le projet.",
+  "Beaucoup d'habitants ont peur pour l'air et pour la santé.",
+  "Ils disent : Paris met sa pollution chez nous.",
+  "Les constructeurs disent : l'air va être meilleur qu'avec le gaz.",
+  "Des experts demandent d'abord une étude de l'air.",
+  "Attention, ce vote ne décide pas.",
+  "Il donne seulement l'avis des habitants.",
+  "La décision finale est à l'État.",
+  "Et ce week-end, à Paris ?",
+  "Dimanche matin, il y a une course de dix kilomètres jusqu'à la tour Eiffel.",
+  "Et dimanche, beaucoup de musées sont gratuits.",
+  "C'est le premier dimanche du mois.",
+  "Voilà, c'est tout pour aujourd'hui.",
+  "Petit résumé.",
+  "Aux États-Unis, il y a six mille emplois en moins en novembre, mais le chômage reste bas.",
+  "Au Congrès, un accord sur le budget est peut-être possible.",
+  "Une juge bloque, pour le moment, le grand arc du président Trump.",
+  "À Paris, le grand magasin BHV ouvre de nouveau.",
+  "Et demain, les habitants de Vitry votent sur une grande usine.",
+  "C'est la fin de ce résumé.",
+  "Merci d'écouter.",
+  "À demain !"
+ ],
+ "glossary": {
+  "bonjour": {
+   "french": "bonjour",
+   "english": "hello; good morning",
+   "level": "A1",
+   "tag": "greetings"
+  },
+  "et": {
+   "french": "et",
+   "english": "and",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "bienvenue": {
+   "french": "la bienvenue",
+   "english": "welcome",
+   "level": "A1",
+   "tag": "greetings"
+  },
+  "voici": {
+   "french": "voici",
+   "english": "here is; here are",
+   "level": "A1",
+   "tag": "general"
+  },
+  "les": {
+   "french": "les",
+   "english": "the",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "nouvelles": {
+   "french": "la nouvelle",
+   "english": "news stories",
+   "level": "A1",
+   "tag": "news"
+  },
+  "du": {
+   "french": "du (de + le)",
+   "english": "of the",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "jour": {
+   "french": "un jour",
+   "english": "day",
+   "level": "A1",
+   "tag": "time"
+  },
+  "en": {
+   "french": "en",
+   "english": "in",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "français": {
+   "french": "français",
+   "english": "French; French people; in French",
+   "level": "A1",
+   "tag": "places"
+  },
+  "très": {
+   "french": "très",
+   "english": "very",
+   "level": "A1",
+   "tag": "general"
+  },
+  "simple": {
+   "french": "simple",
+   "english": "simple; easy",
+   "level": "A1",
+   "tag": "general"
+  },
+  "aujourd'hui": {
+   "french": "aujourd'hui",
+   "english": "today",
+   "level": "A1",
+   "tag": "time"
+  },
+  "nous": {
+   "french": "nous",
+   "english": "we",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "sommes": {
+   "french": "être",
+   "english": "(we) are",
+   "level": "A1",
+   "tag": "general"
+  },
+  "le": {
+   "french": "le",
+   "english": "the",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "cinq": {
+   "french": "cinq",
+   "english": "five",
+   "level": "A1",
+   "tag": "general"
+  },
+  "décembre": {
+   "french": "décembre",
+   "english": "December",
+   "level": "A1",
+   "tag": "time"
+  },
+  "avons": {
+   "french": "avoir",
+   "english": "(we) have",
+   "level": "A1",
+   "tag": "general"
+  },
+  "trois": {
+   "french": "trois",
+   "english": "three",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "sont": {
+   "french": "être",
+   "english": "are",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "des": {
+   "french": "des / de",
+   "english": "some; of the; from the (des États-Unis)",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "états-unis": {
+   "french": "les États-Unis",
+   "english": "the United States",
+   "level": "A1",
+   "tag": "places"
+  },
+  "deux": {
+   "french": "deux",
+   "english": "two",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "de": {
+   "french": "de",
+   "english": "of; from",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "paris": {
+   "french": "Paris",
+   "english": "(name) Paris",
+   "level": "A1",
+   "tag": "places"
+  },
+  "la": {
+   "french": "la / là",
+   "english": "the; (là) there",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "écoutez": {
+   "french": "écouter",
+   "english": "listen",
+   "level": "A1",
+   "tag": "learning"
+  },
+  "bien": {
+   "french": "bien",
+   "english": "well; carefully",
+   "level": "A1",
+   "tag": "general"
+  },
+  "on": {
+   "french": "on",
+   "english": "we",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "commence": {
+   "french": "commencer",
+   "english": "begins; starts (on commence = let's begin)",
+   "level": "A1",
+   "tag": "general"
+  },
+  "première": {
+   "french": "premier",
+   "english": "first",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "nouvelle": {
+   "french": "la nouvelle",
+   "english": "news story",
+   "level": "A1",
+   "tag": "news"
+  },
+  "travail": {
+   "french": "le travail",
+   "english": "work",
+   "level": "A1",
+   "tag": "general"
+  },
+  "aux": {
+   "french": "aux (à + les)",
+   "english": "to the",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "chaque": {
+   "french": "chaque",
+   "english": "each; every",
+   "level": "A1",
+   "tag": "general"
+  },
+  "mois": {
+   "french": "le mois",
+   "english": "month",
+   "level": "A1",
+   "tag": "general"
+  },
+  "gouvernement": {
+   "french": "le gouvernement",
+   "english": "government",
+   "level": "A2",
+   "tag": "politics"
+  },
+  "américain": {
+   "french": "américain",
+   "english": "American (football américain = American football)",
+   "level": "A1",
+   "tag": "sport"
+  },
+  "un": {
+   "french": "un",
+   "english": "a; an; one",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "c'est": {
+   "french": "c'est",
+   "english": "it is; this is",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "avec": {
+   "french": "avec",
+   "english": "with",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "salaire": {
+   "french": "le salaire",
+   "english": "salary; pay",
+   "level": "A2",
+   "tag": "money"
+  },
+  "vendredi": {
+   "french": "vendredi",
+   "english": "Friday",
+   "level": "A1",
+   "tag": "general"
+  },
+  "donne": {
+   "french": "donner",
+   "english": "gives",
+   "level": "A1",
+   "tag": "general"
+  },
+  "novembre": {
+   "french": "novembre",
+   "english": "November",
+   "level": "A1",
+   "tag": "time"
+  },
+  "il": {
+   "french": "il",
+   "english": "he; it; (il y a) there is",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "y": {
+   "french": "y",
+   "english": "(il y a) there is; there are",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "a": {
+   "french": "avoir / à",
+   "english": "has; (à) to, at, in",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "mille": {
+   "french": "mille",
+   "english": "thousand (mille neuf cent = nineteen hundred)",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "ce": {
+   "french": "ce",
+   "english": "this; it (ce sont = they are)",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "n'est": {
+   "french": "être",
+   "english": "is not",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "pas": {
+   "french": "pas",
+   "english": "not (ne... pas)",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "beaucoup": {
+   "french": "beaucoup",
+   "english": "a lot; many (beaucoup de)",
+   "level": "A1",
+   "tag": "general"
+  },
+  "mais": {
+   "french": "mais",
+   "english": "but",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "une": {
+   "french": "une",
+   "english": "a; an; one",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "experts": {
+   "french": "l'expert",
+   "english": "experts",
+   "level": "A2",
+   "tag": "general"
+  },
+  "ils": {
+   "french": "ils",
+   "english": "they",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "pensent": {
+   "french": "penser",
+   "english": "(they) think",
+   "level": "A1",
+   "tag": "general"
+  },
+  "environ": {
+   "french": "environ",
+   "english": "about; approximately",
+   "level": "A1",
+   "tag": "general"
+  },
+  "plus": {
+   "french": "plus",
+   "english": "more",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "petite": {
+   "french": "petit",
+   "english": "small; little",
+   "level": "A1",
+   "tag": "general"
+  },
+  "baisse": {
+   "french": "la baisse",
+   "english": "drop; fall",
+   "level": "A2",
+   "tag": "economy"
+  },
+  "aussi": {
+   "french": "aussi",
+   "english": "also; too",
+   "level": "A1",
+   "tag": "general"
+  },
+  "autre": {
+   "french": "autre",
+   "english": "other; another",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "mauvaise": {
+   "french": "mauvais",
+   "english": "bad",
+   "level": "A1",
+   "tag": "general"
+  },
+  "bas": {
+   "french": "bas",
+   "english": "low",
+   "level": "A2",
+   "tag": "general"
+  },
+  "que": {
+   "french": "que",
+   "english": "that; (parce que) because",
+   "level": "A1",
+   "tag": "general"
+  },
+  "est": {
+   "french": "être",
+   "english": "is",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "ne": {
+   "french": "ne",
+   "english": "not (ne ... pas)",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "trouve": {
+   "french": "trouver",
+   "english": "finds",
+   "level": "A1",
+   "tag": "general"
+  },
+  "quatre": {
+   "french": "quatre",
+   "english": "four",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "pour": {
+   "french": "pour",
+   "english": "for; in order to",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "cent": {
+   "french": "cent",
+   "english": "hundred",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "année": {
+   "french": "l'année",
+   "english": "year",
+   "level": "A1",
+   "tag": "time"
+  },
+  "pendant": {
+   "french": "pendant",
+   "english": "for; during",
+   "level": "A1",
+   "tag": "time"
+  },
+  "selon": {
+   "french": "selon",
+   "english": "according to",
+   "level": "A2",
+   "tag": "general"
+  },
+  "depuis": {
+   "french": "depuis",
+   "english": "since; for (time)",
+   "level": "A1",
+   "tag": "time"
+  },
+  "cinquante": {
+   "french": "cinquante",
+   "english": "fifty",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "disent": {
+   "french": "dire",
+   "english": "say",
+   "level": "A1",
+   "tag": "verbs"
+  },
+  "entreprises": {
+   "french": "l'entreprise",
+   "english": "companies; businesses",
+   "level": "A2",
+   "tag": "economy"
+  },
+  "faire": {
+   "french": "faire",
+   "english": "to do",
+   "level": "A1",
+   "tag": "general"
+  },
+  "alors": {
+   "french": "alors",
+   "english": "so",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "deuxième": {
+   "french": "deuxième",
+   "english": "second",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "budget": {
+   "french": "le budget",
+   "english": "budget",
+   "level": "A1",
+   "tag": "economy"
+  },
+  "congrès": {
+   "french": "le Congrès",
+   "english": "Congress",
+   "level": "A2",
+   "tag": "politics"
+  },
+  "parle": {
+   "french": "parler",
+   "english": "speaks; talks",
+   "level": "A2",
+   "tag": "general"
+  },
+  "doit": {
+   "french": "devoir",
+   "english": "must; has to",
+   "level": "A2",
+   "tag": "general"
+  },
+  "voter": {
+   "french": "voter",
+   "english": "to vote",
+   "level": "A1",
+   "tag": "elections"
+  },
+  "avant": {
+   "french": "avant",
+   "english": "before; ahead of",
+   "level": "A1",
+   "tag": "time"
+  },
+  "jeudi": {
+   "french": "jeudi",
+   "english": "Thursday",
+   "level": "A1",
+   "tag": "time"
+  },
+  "onze": {
+   "french": "onze",
+   "english": "eleven",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "sinon": {
+   "french": "sinon",
+   "english": "otherwise; if not",
+   "level": "A2",
+   "tag": "general"
+  },
+  "fermeture": {
+   "french": "la fermeture",
+   "english": "closure; (government) shutdown",
+   "level": "B1",
+   "tag": "city"
+  },
+  "peu": {
+   "french": "un peu",
+   "english": "a little",
+   "level": "A1",
+   "tag": "general"
+  },
+  "sénateurs": {
+   "french": "le sénateur",
+   "english": "senators",
+   "level": "A2",
+   "tag": "politics"
+  },
+  "républicains": {
+   "french": "un républicain",
+   "english": "Republicans",
+   "level": "A2",
+   "tag": "politics"
+  },
+  "démocrates": {
+   "french": "un démocrate",
+   "english": "Democrats",
+   "level": "A2",
+   "tag": "politics"
+  },
+  "parlent": {
+   "french": "parler",
+   "english": "speak; talk",
+   "level": "A1",
+   "tag": "general"
+  },
+  "problème": {
+   "french": "le problème",
+   "english": "problem",
+   "level": "A1",
+   "tag": "general"
+  },
+  "guerre": {
+   "french": "la guerre",
+   "english": "war",
+   "level": "A2",
+   "tag": "war"
+  },
+  "contre": {
+   "french": "contre",
+   "english": "against",
+   "level": "A1",
+   "tag": "basic"
+  },
+  "l'iran": {
+   "french": "l'Iran",
+   "english": "(name) Iran",
+   "level": "A1",
+   "tag": "names"
+  },
+  "veulent": {
+   "french": "vouloir",
+   "english": "want",
+   "level": "A1",
+   "tag": "verbs"
+  },
+  "limiter": {
+   "french": "limiter",
+   "english": "to limit",
+   "level": "A2",
+   "tag": "politics"
+  },
+  "cette": {
+   "french": "cette",
+   "english": "this",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "dans": {
+   "french": "dans",
+   "english": "in",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "maintenant": {
+   "french": "maintenant",
+   "english": "now",
+   "level": "A1",
+   "tag": "time"
+  },
+  "peut-être": {
+   "french": "peut-être",
+   "english": "maybe; perhaps",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "d'accord": {
+   "french": "d'accord",
+   "english": "agree (être d'accord = to agree); okay",
+   "level": "A1",
+   "tag": "general"
+  },
+  "chef": {
+   "french": "le chef",
+   "english": "leader; head",
+   "level": "A1",
+   "tag": "politics"
+  },
+  "au": {
+   "french": "au (à + le)",
+   "english": "to the; at the",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "sénat": {
+   "french": "le Sénat",
+   "english": "Senate",
+   "level": "A2",
+   "tag": "politics"
+  },
+  "john": {
+   "french": "John",
+   "english": "(name) John Thune",
+   "level": "A1",
+   "tag": "names"
+  },
+  "thune": {
+   "french": "Thune",
+   "english": "(name) John Thune",
+   "level": "A1",
+   "tag": "names"
+  },
+  "vote": {
+   "french": "voter",
+   "english": "votes",
+   "level": "A1",
+   "tag": "politics"
+  },
+  "semaine": {
+   "french": "la semaine",
+   "english": "week",
+   "level": "A1",
+   "tag": "time"
+  },
+  "dit": {
+   "french": "dire",
+   "english": "says; said",
+   "level": "A1",
+   "tag": "general"
+  },
+  "être": {
+   "french": "être",
+   "english": "to be",
+   "level": "A1",
+   "tag": "verbs"
+  },
+  "peut": {
+   "french": "pouvoir",
+   "english": "can; may",
+   "level": "A1",
+   "tag": "general"
+  },
+  "parler": {
+   "french": "parler",
+   "english": "to talk; to speak",
+   "level": "A1",
+   "tag": "communication"
+  },
+  "quatrième": {
+   "french": "quatrième",
+   "english": "fourth",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "moment": {
+   "french": "le moment",
+   "english": "moment",
+   "level": "A1",
+   "tag": "general"
+  },
+  "n'y": {
+   "french": "ne ... y",
+   "english": "(il n'y a pas) there is not / there are not",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "troisième": {
+   "french": "troisième",
+   "english": "third",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "grand": {
+   "french": "grand",
+   "english": "big; large",
+   "level": "A1",
+   "tag": "general"
+  },
+  "haut": {
+   "french": "haut",
+   "english": "high",
+   "level": "A1",
+   "tag": "description"
+  },
+  "devant": {
+   "french": "devant",
+   "english": "in front of; before",
+   "level": "A1",
+   "tag": "places"
+  },
+  "s'appelle": {
+   "french": "s'appeler",
+   "english": "is called; is named",
+   "level": "A1",
+   "tag": "general"
+  },
+  "elle": {
+   "french": "elle",
+   "english": "she; it",
+   "level": "A1",
+   "tag": "general"
+  },
+  "va": {
+   "french": "aller",
+   "english": "is going to (ne va pas = is not going to)",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "encore": {
+   "french": "encore",
+   "english": "again; still",
+   "level": "A1",
+   "tag": "time"
+  },
+  "date": {
+   "french": "la date",
+   "english": "date",
+   "level": "A1",
+   "tag": "time"
+  },
+  "rue": {
+   "french": "la rue",
+   "english": "street",
+   "level": "A1",
+   "tag": "general"
+  },
+  "mairie": {
+   "french": "la mairie",
+   "english": "city hall",
+   "level": "A2",
+   "tag": "city"
+  },
+  "heures": {
+   "french": "l'heure",
+   "english": "hour; o'clock",
+   "level": "A1",
+   "tag": "time"
+  },
+  "après-midi": {
+   "french": "l'après-midi",
+   "english": "afternoon",
+   "level": "A1",
+   "tag": "time"
+  },
+  "pourquoi": {
+   "french": "pourquoi",
+   "english": "why",
+   "level": "A1",
+   "tag": "general"
+  },
+  "d'abord": {
+   "french": "d'abord",
+   "english": "first; first of all",
+   "level": "A2",
+   "tag": "time"
+  },
+  "ensuite": {
+   "french": "ensuite",
+   "english": "next; then",
+   "level": "A1",
+   "tag": "general"
+  },
+  "reste": {
+   "french": "rester",
+   "english": "stays; remains",
+   "level": "A1",
+   "tag": "general"
+  },
+  "presque": {
+   "french": "presque",
+   "english": "almost; nearly",
+   "level": "A1",
+   "tag": "general"
+  },
+  "reçoivent": {
+   "french": "recevoir",
+   "english": "receive; get",
+   "level": "A2",
+   "tag": "verbs"
+  },
+  "leur": {
+   "french": "leur",
+   "english": "their",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "ouvre": {
+   "french": "ouvrir",
+   "english": "opens",
+   "level": "A1",
+   "tag": "general"
+  },
+  "nouveau": {
+   "french": "nouveau",
+   "english": "new",
+   "level": "A1",
+   "tag": "general"
+  },
+  "semaines": {
+   "french": "la semaine",
+   "english": "weeks",
+   "level": "A1",
+   "tag": "time"
+  },
+  "noël": {
+   "french": "Noël",
+   "english": "Christmas",
+   "level": "A1",
+   "tag": "holidays"
+  },
+  "l'entreprise": {
+   "french": "l'entreprise",
+   "english": "the company",
+   "level": "A2",
+   "tag": "economy"
+  },
+  "dix-huit": {
+   "french": "dix-huit",
+   "english": "eighteen",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "cinquième": {
+   "french": "cinquième",
+   "english": "fifth",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "ville": {
+   "french": "une ville",
+   "english": "city; town",
+   "level": "A2",
+   "tag": "general"
+  },
+  "demain": {
+   "french": "demain",
+   "english": "tomorrow",
+   "level": "A1",
+   "tag": "general"
+  },
+  "dimanche": {
+   "french": "le dimanche",
+   "english": "Sunday",
+   "level": "A1",
+   "tag": "time"
+  },
+  "peuvent": {
+   "french": "pouvoir",
+   "english": "can; may (they)",
+   "level": "A1",
+   "tag": "general"
+  },
+  "ans": {
+   "french": "un an",
+   "english": "years (à seize ans = at sixteen)",
+   "level": "A1",
+   "tag": "time"
+  },
+  "d'un": {
+   "french": "de",
+   "english": "of a; (besoin d'un) need a",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "bois": {
+   "french": "le bois",
+   "english": "wood (en bois = wooden)",
+   "level": "A2",
+   "tag": "materials"
+  },
+  "coûte": {
+   "french": "coûter",
+   "english": "costs",
+   "level": "A1",
+   "tag": "economy"
+  },
+  "cents": {
+   "french": "cent",
+   "english": "hundred",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "millions": {
+   "french": "le million",
+   "english": "millions",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "euros": {
+   "french": "l'euro",
+   "english": "euros",
+   "level": "A1",
+   "tag": "economy"
+  },
+  "ont": {
+   "french": "avoir",
+   "english": "have",
+   "level": "A1",
+   "tag": "verbs"
+  },
+  "peur": {
+   "french": "la peur",
+   "english": "fear (avoir peur = to be afraid)",
+   "level": "A1",
+   "tag": "feelings"
+  },
+  "étude": {
+   "french": "l'étude",
+   "english": "study; analysis",
+   "level": "A2",
+   "tag": "general"
+  },
+  "attention": {
+   "french": "attention",
+   "english": "watch out; careful",
+   "level": "A1",
+   "tag": "general"
+  },
+  "seulement": {
+   "french": "seulement",
+   "english": "only",
+   "level": "A1",
+   "tag": "general"
+  },
+  "l'état": {
+   "french": "l'État",
+   "english": "the State; the government",
+   "level": "A1",
+   "tag": "politics"
+  },
+  "week-end": {
+   "french": "le week-end",
+   "english": "weekend",
+   "level": "A1",
+   "tag": "time"
+  },
+  "matin": {
+   "french": "le matin",
+   "english": "morning",
+   "level": "A1",
+   "tag": "time"
+  },
+  "premier": {
+   "french": "premier",
+   "english": "first (le premier décembre = December first)",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "voilà": {
+   "french": "voilà",
+   "english": "there you go; that's it",
+   "level": "A1",
+   "tag": "general"
+  },
+  "tout": {
+   "french": "tout",
+   "english": "everything; all",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "petit": {
+   "french": "petit",
+   "english": "small",
+   "level": "A1",
+   "tag": "general"
+  },
+  "résumé": {
+   "french": "un résumé",
+   "english": "summary",
+   "level": "A2",
+   "tag": "news"
+  },
+  "sur": {
+   "french": "sur",
+   "english": "on; about",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "grande": {
+   "french": "grand",
+   "english": "big; great",
+   "level": "A1",
+   "tag": "description"
+  },
+  "fin": {
+   "french": "la fin",
+   "english": "end",
+   "level": "A1",
+   "tag": "general"
+  },
+  "merci": {
+   "french": "merci",
+   "english": "thank you",
+   "level": "A1",
+   "tag": "greetings"
+  },
+  "d'écouter": {
+   "french": "écouter",
+   "english": "(merci d'écouter) thanks for listening",
+   "level": "A1",
+   "tag": "general"
+  },
+  "samedi": {
+   "french": "le samedi",
+   "english": "Saturday",
+   "level": "A1",
+   "tag": "time"
+  },
+  "région": {
+   "french": "la région",
+   "english": "region; area",
+   "level": "A1",
+   "tag": "places"
+  },
+  "parisienne": {
+   "french": "parisien",
+   "english": "Parisian; of Paris",
+   "level": "A1",
+   "tag": "places"
+  },
+  "compte": {
+   "french": "compter",
+   "english": "counts",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "emplois": {
+   "french": "un emploi",
+   "english": "jobs",
+   "level": "A1",
+   "tag": "work"
+  },
+  "emploi": {
+   "french": "un emploi",
+   "english": "job",
+   "level": "A1",
+   "tag": "work"
+  },
+  "chiffres": {
+   "french": "le chiffre",
+   "english": "figures; numbers",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "mauvais": {
+   "french": "mauvais",
+   "english": "bad",
+   "level": "A1",
+   "tag": "general"
+  },
+  "six": {
+   "french": "six",
+   "english": "six",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "moins": {
+   "french": "moins",
+   "english": "less; fewer",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "surprise": {
+   "french": "la surprise",
+   "english": "surprise",
+   "level": "A1",
+   "tag": "general"
+  },
+  "attendent": {
+   "french": "attendre",
+   "english": "expect; are waiting",
+   "level": "A1",
+   "tag": "general"
+  },
+  "hausse": {
+   "french": "la hausse",
+   "english": "rise; increase",
+   "level": "A2",
+   "tag": "economy"
+  },
+  "quatre-vingt-dix": {
+   "french": "quatre-vingt-dix",
+   "english": "ninety",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "non": {
+   "french": "non",
+   "english": "no",
+   "level": "A1",
+   "tag": "general"
+  },
+  "corrige": {
+   "french": "corriger",
+   "english": "corrects; revises",
+   "level": "A2",
+   "tag": "general"
+  },
+  "septembre": {
+   "french": "septembre",
+   "english": "September",
+   "level": "A1",
+   "tag": "time"
+  },
+  "octobre": {
+   "french": "octobre",
+   "english": "October",
+   "level": "A1",
+   "tag": "time"
+  },
+  "nouveaux": {
+   "french": "nouveau",
+   "english": "new",
+   "level": "A1",
+   "tag": "general"
+  },
+  "soixante-dix-huit": {
+   "french": "soixante-dix-huit",
+   "english": "seventy-eight",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "prévu": {
+   "french": "prévu",
+   "english": "expected; planned",
+   "level": "A2",
+   "tag": "general"
+  },
+  "bonne": {
+   "french": "bon",
+   "english": "good",
+   "level": "A1",
+   "tag": "general"
+  },
+  "chômage": {
+   "french": "le chômage",
+   "english": "unemployment",
+   "level": "A2",
+   "tag": "work"
+  },
+  "quand": {
+   "french": "quand",
+   "english": "when",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "personne": {
+   "french": "une personne",
+   "english": "person",
+   "level": "A1",
+   "tag": "people"
+  },
+  "personnes": {
+   "french": "une personne",
+   "english": "people; persons",
+   "level": "A1",
+   "tag": "people"
+  },
+  "cherche": {
+   "french": "chercher",
+   "english": "looks for",
+   "level": "A1",
+   "tag": "general"
+  },
+  "cherchent": {
+   "french": "chercher",
+   "english": "look for",
+   "level": "A1",
+   "tag": "general"
+  },
+  "taux": {
+   "french": "le taux",
+   "english": "rate",
+   "level": "B1",
+   "tag": "economy"
+  },
+  "dernière": {
+   "french": "dernier",
+   "english": "last",
+   "level": "A1",
+   "tag": "time"
+  },
+  "pourtant": {
+   "french": "pourtant",
+   "english": "however; yet",
+   "level": "A2",
+   "tag": "grammar"
+  },
+  "chômeurs": {
+   "french": "le chômeur",
+   "english": "unemployed people",
+   "level": "A2",
+   "tag": "work"
+  },
+  "vie": {
+   "french": "la vie",
+   "english": "life",
+   "level": "A1",
+   "tag": "general"
+  },
+  "difficile": {
+   "french": "difficile",
+   "english": "difficult; hard",
+   "level": "A1",
+   "tag": "general"
+  },
+  "site": {
+   "french": "le site",
+   "english": "website",
+   "level": "A1",
+   "tag": "technology"
+  },
+  "indeed": {
+   "french": "Indeed",
+   "english": "(name) Indeed, a job website",
+   "level": "A1",
+   "tag": "names"
+  },
+  "record": {
+   "french": "le record",
+   "english": "record",
+   "level": "A1",
+   "tag": "general"
+  },
+  "sans": {
+   "french": "sans",
+   "english": "without",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "crise": {
+   "french": "la crise",
+   "english": "crisis; recession",
+   "level": "A2",
+   "tag": "economy"
+  },
+  "neuf": {
+   "french": "neuf",
+   "english": "nine",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "elles": {
+   "french": "elles",
+   "english": "they (feminine)",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "savent": {
+   "french": "savoir",
+   "english": "know",
+   "level": "A1",
+   "tag": "general"
+  },
+  "quoi": {
+   "french": "quoi",
+   "english": "what",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "recrutent": {
+   "french": "recruter",
+   "english": "hire",
+   "level": "B1",
+   "tag": "work"
+  },
+  "hier": {
+   "french": "hier",
+   "english": "yesterday",
+   "level": "A1",
+   "tag": "time"
+  },
+  "meilleure": {
+   "french": "meilleur",
+   "english": "better",
+   "level": "A1",
+   "tag": "general"
+  },
+  "meilleur": {
+   "french": "meilleur",
+   "english": "better",
+   "level": "A1",
+   "tag": "general"
+  },
+  "ensemble": {
+   "french": "ensemble",
+   "english": "together",
+   "level": "A1",
+   "tag": "general"
+  },
+  "accord": {
+   "french": "un accord",
+   "english": "agreement; deal",
+   "level": "A2",
+   "tag": "politics"
+  },
+  "possible": {
+   "french": "possible",
+   "english": "possible",
+   "level": "A1",
+   "tag": "general"
+  },
+  "toujours": {
+   "french": "toujours",
+   "english": "still; always",
+   "level": "A1",
+   "tag": "time"
+  },
+  "prépare": {
+   "french": "préparer",
+   "english": "prepares",
+   "level": "A1",
+   "tag": "general"
+  },
+  "début": {
+   "french": "le début",
+   "english": "beginning; start",
+   "level": "A1",
+   "tag": "time"
+  },
+  "prochaine": {
+   "french": "prochain",
+   "english": "next",
+   "level": "A1",
+   "tag": "time"
+  },
+  "texte": {
+   "french": "le texte",
+   "english": "text",
+   "level": "A1",
+   "tag": "general"
+  },
+  "prêt": {
+   "french": "prêt",
+   "english": "ready",
+   "level": "A1",
+   "tag": "general"
+  },
+  "lundi": {
+   "french": "le lundi",
+   "english": "Monday",
+   "level": "A1",
+   "tag": "time"
+  },
+  "agriculteurs": {
+   "french": "un agriculteur",
+   "english": "farmers",
+   "level": "A2",
+   "tag": "work"
+  },
+  "armée": {
+   "french": "une armée",
+   "english": "army; military",
+   "level": "A2",
+   "tag": "politics"
+  },
+  "retour": {
+   "french": "le retour",
+   "english": "return",
+   "level": "A1",
+   "tag": "general"
+  },
+  "président": {
+   "french": "le président",
+   "english": "president",
+   "level": "A1",
+   "tag": "politics"
+  },
+  "trump": {
+   "french": "Trump",
+   "english": "(name) Donald Trump",
+   "level": "A1",
+   "tag": "names"
+  },
+  "vingt-cinq": {
+   "french": "vingt-cinq",
+   "english": "twenty-five",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "fermetures": {
+   "french": "la fermeture",
+   "english": "shutdowns; closures",
+   "level": "A2",
+   "tag": "politics"
+  },
+  "arc": {
+   "french": "un arc",
+   "english": "arch",
+   "level": "A1",
+   "tag": "places"
+  },
+  "washington": {
+   "french": "Washington",
+   "english": "(name) Washington, D.C.",
+   "level": "A1",
+   "tag": "places"
+  },
+  "veut": {
+   "french": "vouloir",
+   "english": "wants",
+   "level": "A1",
+   "tag": "general"
+  },
+  "construire": {
+   "french": "construire",
+   "english": "to build",
+   "level": "A2",
+   "tag": "general"
+  },
+  "construction": {
+   "french": "la construction",
+   "english": "construction; building",
+   "level": "A2",
+   "tag": "general"
+  },
+  "monument": {
+   "french": "le monument",
+   "english": "monument",
+   "level": "A1",
+   "tag": "places"
+  },
+  "comme": {
+   "french": "comme",
+   "english": "like; as",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "triomphe": {
+   "french": "le triomphe",
+   "english": "triumph (Arc de Triomphe)",
+   "level": "A1",
+   "tag": "places"
+  },
+  "soixante-seize": {
+   "french": "soixante-seize",
+   "english": "seventy-six",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "mètres": {
+   "french": "le mètre",
+   "english": "meters",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "entre": {
+   "french": "entre",
+   "english": "between",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "lincoln": {
+   "french": "Lincoln",
+   "english": "(name) Lincoln (Lincoln Memorial)",
+   "level": "A1",
+   "tag": "names"
+  },
+  "memorial": {
+   "french": "Memorial",
+   "english": "(name) Memorial (Lincoln Memorial)",
+   "level": "A1",
+   "tag": "names"
+  },
+  "cimetière": {
+   "french": "le cimetière",
+   "english": "cemetery",
+   "level": "A2",
+   "tag": "places"
+  },
+  "arlington": {
+   "french": "Arlington",
+   "english": "(name) Arlington",
+   "level": "A1",
+   "tag": "names"
+  },
+  "vont": {
+   "french": "aller",
+   "english": "go",
+   "level": "A1",
+   "tag": "general"
+  },
+  "tribunal": {
+   "french": "le tribunal",
+   "english": "court",
+   "level": "A2",
+   "tag": "justice"
+  },
+  "juge": {
+   "french": "le juge / la juge",
+   "english": "judge",
+   "level": "A2",
+   "tag": "justice"
+  },
+  "fédérale": {
+   "french": "fédéral",
+   "english": "federal",
+   "level": "A2",
+   "tag": "politics"
+  },
+  "prend": {
+   "french": "prendre",
+   "english": "takes; makes (a decision)",
+   "level": "A1",
+   "tag": "general"
+  },
+  "décision": {
+   "french": "la décision",
+   "english": "decision",
+   "level": "A2",
+   "tag": "general"
+  },
+  "tanya": {
+   "french": "Tanya",
+   "english": "(name) Tanya Chutkan",
+   "level": "A1",
+   "tag": "names"
+  },
+  "chutkan": {
+   "french": "Chutkan",
+   "english": "(name) Tanya Chutkan",
+   "level": "A1",
+   "tag": "names"
+  },
+  "bloque": {
+   "french": "bloquer",
+   "english": "blocks",
+   "level": "A2",
+   "tag": "justice"
+  },
+  "finale": {
+   "french": "final",
+   "english": "final",
+   "level": "A1",
+   "tag": "general"
+  },
+  "étudier": {
+   "french": "étudier",
+   "english": "to study; to examine",
+   "level": "A1",
+   "tag": "general"
+  },
+  "dossier": {
+   "french": "le dossier",
+   "english": "case; file",
+   "level": "A2",
+   "tag": "justice"
+  },
+  "instant": {
+   "french": "un instant",
+   "english": "moment (pour l'instant = for now)",
+   "level": "A1",
+   "tag": "time"
+  },
+  "travaux": {
+   "french": "les travaux",
+   "english": "construction work; works",
+   "level": "A2",
+   "tag": "general"
+  },
+  "bhv": {
+   "french": "BHV",
+   "english": "(name) BHV, a Paris department store",
+   "level": "A1",
+   "tag": "names"
+  },
+  "magasin": {
+   "french": "le magasin",
+   "english": "store; shop",
+   "level": "A1",
+   "tag": "shopping"
+  },
+  "quartier": {
+   "french": "le quartier",
+   "english": "neighborhood",
+   "level": "A1",
+   "tag": "places"
+  },
+  "marais": {
+   "french": "le Marais",
+   "english": "(name) the Marais, a Paris neighborhood",
+   "level": "A1",
+   "tag": "places"
+  },
+  "rivoli": {
+   "french": "Rivoli",
+   "english": "(name) rue de Rivoli",
+   "level": "A1",
+   "tag": "places"
+  },
+  "face": {
+   "french": "la face",
+   "english": "face (en face de = opposite, across from)",
+   "level": "A1",
+   "tag": "places"
+  },
+  "achète": {
+   "french": "acheter",
+   "english": "buys",
+   "level": "A1",
+   "tag": "shopping"
+  },
+  "acheter": {
+   "french": "acheter",
+   "english": "to buy",
+   "level": "A1",
+   "tag": "shopping"
+  },
+  "vêtements": {
+   "french": "le vêtement",
+   "english": "clothes",
+   "level": "A1",
+   "tag": "shopping"
+  },
+  "meubles": {
+   "french": "le meuble",
+   "english": "furniture",
+   "level": "A1",
+   "tag": "shopping"
+  },
+  "outils": {
+   "french": "un outil",
+   "english": "tools",
+   "level": "A2",
+   "tag": "shopping"
+  },
+  "ferme": {
+   "french": "fermer",
+   "english": "closes; (fermé) closed",
+   "level": "A1",
+   "tag": "general"
+  },
+  "clients": {
+   "french": "le client",
+   "english": "customers",
+   "level": "A1",
+   "tag": "shopping"
+  },
+  "assurance": {
+   "french": "une assurance",
+   "english": "insurance",
+   "level": "B1",
+   "tag": "economy"
+  },
+  "sécurité": {
+   "french": "la sécurité",
+   "english": "safety; security",
+   "level": "A2",
+   "tag": "general"
+  },
+  "feu": {
+   "french": "le feu",
+   "english": "fire",
+   "level": "A1",
+   "tag": "general"
+  },
+  "employés": {
+   "french": "un employé",
+   "english": "employees",
+   "level": "A1",
+   "tag": "work"
+  },
+  "soixante": {
+   "french": "soixante",
+   "english": "sixty",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "sortir": {
+   "french": "sortir",
+   "english": "to go out (Sortir à Paris = a website name)",
+   "level": "A1",
+   "tag": "names"
+  },
+  "gros": {
+   "french": "gros",
+   "english": "big",
+   "level": "A1",
+   "tag": "general"
+  },
+  "problèmes": {
+   "french": "le problème",
+   "english": "problems",
+   "level": "A1",
+   "tag": "general"
+  },
+  "argent": {
+   "french": "l'argent",
+   "english": "money",
+   "level": "A1",
+   "tag": "economy"
+  },
+  "audience": {
+   "french": "une audience",
+   "english": "court hearing",
+   "level": "B2",
+   "tag": "justice"
+  },
+  "décider": {
+   "french": "décider",
+   "english": "to decide",
+   "level": "A1",
+   "tag": "general"
+  },
+  "décide": {
+   "french": "décider",
+   "english": "decides",
+   "level": "A1",
+   "tag": "general"
+  },
+  "avenir": {
+   "french": "l'avenir",
+   "english": "future",
+   "level": "A2",
+   "tag": "time"
+  },
+  "plusieurs": {
+   "french": "plusieurs",
+   "english": "several",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "près": {
+   "french": "près",
+   "english": "near (près de = near)",
+   "level": "A1",
+   "tag": "places"
+  },
+  "vitry-sur-seine": {
+   "french": "Vitry-sur-Seine",
+   "english": "(name) Vitry-sur-Seine, a town south of Paris",
+   "level": "A1",
+   "tag": "places"
+  },
+  "vitry": {
+   "french": "Vitry",
+   "english": "(name) Vitry-sur-Seine",
+   "level": "A1",
+   "tag": "places"
+  },
+  "sud": {
+   "french": "le sud",
+   "english": "south",
+   "level": "A1",
+   "tag": "places"
+  },
+  "habitants": {
+   "french": "un habitant",
+   "english": "residents; inhabitants",
+   "level": "A2",
+   "tag": "people"
+  },
+  "votent": {
+   "french": "voter",
+   "english": "vote",
+   "level": "A1",
+   "tag": "politics"
+  },
+  "partir": {
+   "french": "partir",
+   "english": "to leave (à partir de = from, starting at)",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "seize": {
+   "french": "seize",
+   "english": "sixteen",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "projet": {
+   "french": "le projet",
+   "english": "project; plan",
+   "level": "A2",
+   "tag": "general"
+  },
+  "thermo-sur-seine": {
+   "french": "Thermo-sur-Seine",
+   "english": "(name) Thermo-sur-Seine, the plant project",
+   "level": "A1",
+   "tag": "names"
+  },
+  "usine": {
+   "french": "une usine",
+   "english": "factory; plant",
+   "level": "A2",
+   "tag": "environment"
+  },
+  "brûler": {
+   "french": "brûler",
+   "english": "to burn",
+   "level": "A2",
+   "tag": "environment"
+  },
+  "déchets": {
+   "french": "le déchet",
+   "english": "waste; garbage",
+   "level": "A2",
+   "tag": "environment"
+  },
+  "chaleur": {
+   "french": "la chaleur",
+   "english": "heat",
+   "level": "A1",
+   "tag": "environment"
+  },
+  "chauffe": {
+   "french": "chauffer",
+   "english": "heats",
+   "level": "A1",
+   "tag": "environment"
+  },
+  "logements": {
+   "french": "le logement",
+   "english": "homes; housing units",
+   "level": "A2",
+   "tag": "housing"
+  },
+  "constructeurs": {
+   "french": "le constructeur",
+   "english": "builders; developers",
+   "level": "B1",
+   "tag": "general"
+  },
+  "gaz": {
+   "french": "le gaz",
+   "english": "gas",
+   "level": "A1",
+   "tag": "environment"
+  },
+  "milliard": {
+   "french": "le milliard",
+   "english": "billion",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "commencer": {
+   "french": "commencer",
+   "english": "to start",
+   "level": "A1",
+   "tag": "general"
+  },
+  "trente": {
+   "french": "trente",
+   "english": "thirty",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "cheminées": {
+   "french": "la cheminée",
+   "english": "chimneys; smokestacks",
+   "level": "A2",
+   "tag": "environment"
+  },
+  "maire": {
+   "french": "le maire",
+   "english": "mayor",
+   "level": "A1",
+   "tag": "politics"
+  },
+  "air": {
+   "french": "l'air",
+   "english": "air",
+   "level": "A1",
+   "tag": "environment"
+  },
+  "santé": {
+   "french": "la santé",
+   "english": "health",
+   "level": "A1",
+   "tag": "health"
+  },
+  "met": {
+   "french": "mettre",
+   "english": "puts",
+   "level": "A1",
+   "tag": "general"
+  },
+  "sa": {
+   "french": "sa",
+   "english": "its; his; her",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "pollution": {
+   "french": "la pollution",
+   "english": "pollution",
+   "level": "A1",
+   "tag": "environment"
+  },
+  "chez": {
+   "french": "chez",
+   "english": "at the home of (chez nous = at our place)",
+   "level": "A1",
+   "tag": "grammar"
+  },
+  "demandent": {
+   "french": "demander",
+   "english": "ask for",
+   "level": "A1",
+   "tag": "general"
+  },
+  "avis": {
+   "french": "un avis",
+   "english": "opinion",
+   "level": "A2",
+   "tag": "general"
+  },
+  "course": {
+   "french": "la course",
+   "english": "race (running)",
+   "level": "A1",
+   "tag": "sports"
+  },
+  "dix": {
+   "french": "dix",
+   "english": "ten",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "kilomètres": {
+   "french": "le kilomètre",
+   "english": "kilometers",
+   "level": "A1",
+   "tag": "numbers"
+  },
+  "tour": {
+   "french": "la tour",
+   "english": "tower",
+   "level": "A1",
+   "tag": "places"
+  },
+  "eiffel": {
+   "french": "Eiffel",
+   "english": "(name) the Eiffel Tower",
+   "level": "A1",
+   "tag": "places"
+  },
+  "musées": {
+   "french": "le musée",
+   "english": "museums",
+   "level": "A1",
+   "tag": "culture"
+  },
+  "gratuits": {
+   "french": "gratuit",
+   "english": "free (no cost)",
+   "level": "A1",
+   "tag": "shopping"
   }
+ }
 }
